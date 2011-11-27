@@ -23,7 +23,9 @@ Source: [https://github.com/parm289/SiriProxy-SiriIMDB](https://github.com/parm2
 **That's What She Said (john baker)**
 Responds with "That's what she said!" when appropriate.
 
-Source: [https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid](https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid)
+Source: [https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid] (https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid)
+Video: [http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a] (http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a)
+
 
 ###Other Plugin Videos
 
