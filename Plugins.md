@@ -15,6 +15,7 @@ Source: [https://github.com/senmu/SiriProxy/tree/hockeyscores](https://github.co
 Video: [http://vimeo.com/32431965](http://vimeo.com/32431965)
 
 **IMDB Plugin (parm289)**
+
 Gives Siri access to the ratings, cast members, and release dates of every movie/TV show on IMDB.  Ask her "Should I see ____?" and she'll even give you a personal recommendation based on the movie/show's rating!
 
 Source: [https://github.com/parm289/SiriProxy-SiriIMDB](https://github.com/parm289/SiriProxy-SiriIMDB)
