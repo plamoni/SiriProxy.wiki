@@ -1,7 +1,32 @@
 Here's a list of plugins that people have created, along with their sources and demo videos when available:
 
-**SiriProxy-Thermostat**  
+###Current Plugins
+
+**The Original RadioThermostat Thermostat plugin**  
 This is an example plugin that shows some simple plugin concepts. Check it out if you want a template for building your own plugin aside from the included example plugin.
 
 Video: [http://www.youtube.com/watch?v=AN6wy0keQqo](http://www.youtube.com/watch?v=AN6wy0keQqo)  
 Source: [https://github.com/plamoni/SiriProxy-Thermostat](https://github.com/plamoni/SiriProxy-Thermostat)
+
+**Sam Lu's Hockey Scores plugin**  
+Gets hockey scores and reads them back to you!
+
+Source: [https://github.com/senmu/SiriProxy/tree/hockeyscores](https://github.com/senmu/SiriProxy/tree/hockeyscores)  
+Video: [http://vimeo.com/32431965](http://vimeo.com/32431965)
+
+###Other Plugin Videos
+
+There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
+
+**Dominick D'Aniello's Twitter plugin**   
+Video: [http://www.youtube.com/watch?v=kM7Th-zcCSc](http://www.youtube.com/watch?v=kM7Th-zcCSc)  
+
+**Ninja0091's Dreambox plugin**   
+Video: [http://www.youtube.com/watch?v=jke2bl7Vkbo](http://www.youtube.com/watch?v=jke2bl7Vkbo)   
+
+**Hjaltij's Plex plugin**  
+Video: [http://www.youtube.com/watch?v=eChSxAxcxUE](http://www.youtube.com/watch?v=eChSxAxcxUE) 
+
+**Brandon Fiquett's Car Controlling plugin**   
+Info: [http://fiquett.com/?p=791](http://fiquett.com/?p=791)  
+Video: [http://www.youtube.com/watch?v=aPCpqXyFA8U](http://www.youtube.com/watch?v=aPCpqXyFA8U)  
