@@ -8,6 +8,13 @@ This is an example plugin that shows some simple plugin concepts. Check it out i
 Video: [http://www.youtube.com/watch?v=AN6wy0keQqo](http://www.youtube.com/watch?v=AN6wy0keQqo)  
 Source: [https://github.com/plamoni/SiriProxy-Thermostat](https://github.com/plamoni/SiriProxy-Thermostat)
 
+**Twitter (netpro2k)**   
+Teaches Siri how to tweet
+
+Source: [https://github.com/netpro2k/SiriProxy-twitter]
+(https://github.com/netpro2k/SiriProxy-twitter)  
+Video: [http://www.youtube.com/watch?v=kM7Th-zcCSc](http://www.youtube.com/watch?v=kM7Th-zcCSc)  
+
 **Sam Lu's Hockey Scores plugin**  
 Gets hockey scores and reads them back to you!
 
@@ -37,9 +44,6 @@ Video: [http://www.youtube.com/watch?v=C8Jdz157Shw](http://www.youtube.com/watch
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
-
-**Dominick D'Aniello's Twitter plugin**   
-Video: [http://www.youtube.com/watch?v=kM7Th-zcCSc](http://www.youtube.com/watch?v=kM7Th-zcCSc)  
 
 **Ninja0091's Dreambox plugin**   
 Video: [http://www.youtube.com/watch?v=jke2bl7Vkbo](http://www.youtube.com/watch?v=jke2bl7Vkbo)   
