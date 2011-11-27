@@ -2,9 +2,9 @@ This page might be useful for storing common errors and their solutions that peo
 
 **git://github.com/chendo/cora.git (at master) is not checked out. Please run `bundle install**
 
-Cause: Install bundler before rvm and ruby 1.9.3
+Cause: Installed bundler before rvm and ruby 1.9.3
 
-Solution: Update bundler for ruby 1.9.3, and try bundle install again. Also make sure rvm is setup correctly
+Solution: Update bundler for ruby 1.9.3(sudo gem install bundler), and try bundle install again. Also make sure rvm is setup correctly
 
 **-bash: rvm: command not found**
 
