@@ -28,6 +28,12 @@ Source: [https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-th
 Video: [http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a](http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a)
 
 
+**Simon Maddox's Spotify plugin**  
+Control Spotify with Siri.
+
+Source: [https://github.com/simonmaddox/SiriProxy-Spotify/](https://github.com/simonmaddox/SiriProxy-Spotify)   
+Video: [http://www.youtube.com/watch?v=C8Jdz157Shw](http://www.youtube.com/watch?v=C8Jdz157Shw)
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
