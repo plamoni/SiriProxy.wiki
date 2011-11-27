@@ -20,11 +20,12 @@ Gives Siri access to the ratings, cast members, and release dates of every movie
 
 Source: [https://github.com/parm289/SiriProxy-SiriIMDB](https://github.com/parm289/SiriProxy-SiriIMDB)
 
-**That's What She Said (john baker)**
+**That's What She Said (johnbaker)**
 Responds with "That's what she said!" when appropriate.
 
-Source: [https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid] (https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid)
-Video: [http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a] (http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a)
+Source: [https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid](https://github.com/johnbaker/SiriProxy/tree/master/plugins/siriproxy-thatswhatshesaid)
+
+Video: [http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a](http://www.youtube.com/watch?v=p4LamngB070&feature=youtu.be&a)
 
 
 ###Other Plugin Videos
