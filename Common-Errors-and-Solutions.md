@@ -1,5 +1,11 @@
 This page might be useful for storing common errors and their solutions that people find:
 
+
+**Useful tip**
+
+If you are getting any strange error having to do with a specific gem like libxml or CFPropertyList, simply use Sudo gem uninstall *plugin* and run bundle install. Using rvm seems to get some gem versions mixed up sometimes!
+
+
 **git://github.com/chendo/cora.git (at master) is not checked out. Please run `bundle install**
 
 Cause: Installed bundler before rvm and ruby 1.9.3
