@@ -41,7 +41,7 @@ Control Spotify with Siri.
 Source: [https://github.com/simonmaddox/SiriProxy-Spotify/](https://github.com/simonmaddox/SiriProxy-Spotify)   
 Video: [http://www.youtube.com/watch?v=C8Jdz157Shw](http://www.youtube.com/watch?v=C8Jdz157Shw)
 
-**Fiquett's Viper SmartStart plugin**	
+**Brandon Fiquett's Viper SmartStart plugin**	
 Info: [http://fiquett.com/?cat=472](http://fiquett.com/?cat=472)       
 Source: [https://github.com/fiquett/SiriProxy-ViperControl](https://github.com/fiquett/SiriProxy-ViperControl)	 
 Video: [http://www.youtube.com/watch?v=aPCpqXyFA8U](http://www.youtube.com/watch?v=aPCpqXyFA8U)  
