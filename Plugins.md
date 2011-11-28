@@ -41,6 +41,12 @@ Control Spotify with Siri.
 Source: [https://github.com/simonmaddox/SiriProxy-Spotify/](https://github.com/simonmaddox/SiriProxy-Spotify)   
 Video: [http://www.youtube.com/watch?v=C8Jdz157Shw](http://www.youtube.com/watch?v=C8Jdz157Shw)
 
+**Fiquett's Viper SmartStart plugin**	
+Info: [http://fiquett.com/?cat=472](http://fiquett.com/?cat=472)       
+Source: [https://github.com/fiquett/SiriProxy-ViperControl](https://github.com/fiquett/SiriProxy-ViperControl)	 
+Video: [http://www.youtube.com/watch?v=aPCpqXyFA8U](http://www.youtube.com/watch?v=aPCpqXyFA8U)  
+
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
@@ -50,7 +56,3 @@ Video: [http://www.youtube.com/watch?v=jke2bl7Vkbo](http://www.youtube.com/watch
 
 **Hjaltij's Plex plugin**  
 Video: [http://www.youtube.com/watch?v=eChSxAxcxUE](http://www.youtube.com/watch?v=eChSxAxcxUE) 
-
-**Brandon Fiquett's Car Controlling plugin**   
-Info: [http://fiquett.com/?p=791](http://fiquett.com/?p=791)  
-Video: [http://www.youtube.com/watch?v=aPCpqXyFA8U](http://www.youtube.com/watch?v=aPCpqXyFA8U)  
