@@ -50,9 +50,9 @@ Video: [http://www.youtube.com/watch?v=aPCpqXyFA8U](http://www.youtube.com/watch
 Source: [https://github.com/hjaltij/SiriProxy-Plex](https://github.com/hjaltij/SiriProxy-Plex)	
 Video: [http://www.youtube.com/watch?v=eChSxAxcxUE](http://www.youtube.com/watch?v=eChSxAxcxUE)  
 
-**Bikr's Launcher Plugin**
-Source: [https://github.com/bikr/siriproxy-launcher](https://github.com/bikr/siriproxy-launcher)
-Video: Coming Soon "Forgot Camera, iphone had only one"
+**Bikr's Launcher Plugin**  
+Source: [https://github.com/bikr/siriproxy-launcher](https://github.com/bikr/siriproxy-launcher)	
+Video: Coming Soon  
 
 ###Other Plugin Videos
 
