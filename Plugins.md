@@ -63,7 +63,11 @@ Video: Coming Soon
 Source: [https://github.com/parm289/SiriProxy-SiriTunes](https://github.com/parm289/SiriProxy-SiriTunes)
 
 **joshua stein's Ecobee Thermostat Plugin**  
-Source: [https://github.com/jcs/siriproxy-ecobee](https://github.com/jcs/siriproxy-ecobee)	
+Source: [https://github.com/jcs/siriproxy-ecobee](https://github.com/jcs/siriproxy-ecobee)
+
+**Daniele Lando's RemoteExecution Plugin**  
+This simple & fully customizable pluging for SiriProxy permits to launch any App and any other terminal command from Siri.
+Source: [https://github.com/timetravel0/RemoteExecution-SiriProxy](https://github.com/timetravel0/RemoteExecution-SiriProxy)	
 
 ###Other Plugin Videos
 
