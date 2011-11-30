@@ -66,4 +66,7 @@ Source: [https://github.com/jcs/siriproxy-ecobee](https://github.com/jcs/siripro
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
 
 **Ninja0091's Dreambox plugin**   
-Video: [http://www.youtube.com/watch?v=jke2bl7Vkbo](http://www.youtube.com/watch?v=jke2bl7Vkbo)   
+Video: [http://www.youtube.com/watch?v=jke2bl7Vkbo](http://www.youtube.com/watch?v=jke2bl7Vkbo)
+
+** todd treece's arduino remote plugin**   
+Video: [http://vimeo.com/32891123](http://vimeo.com/32891123)  
