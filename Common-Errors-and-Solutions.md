@@ -21,3 +21,15 @@ Solution: Go back and make sure you follow install instructions about adding bas
 **~/siriproxy_new/siri_proxy/plugin_manager.rb:23:in `initialize': wrong number o f arguments(1 for 0) (ArgumentError)**
 
 Cause/Solution(parm289): "the error came because i accidentally deleted the initialize method for my plugin class"
+
+**~/.rvm/rubies/ruby-1.9.3-p0/lib/ruby/site_ruby/1.9.1/rubygems/dependency.rb:247:in `to_specs': Could not find siriproxy (>= 0) etc.**
+
+Cause: You didnt follow the readme instructions! (maybe)
+
+Solution: Go through the steps again and make sure you run "rake install"
+
+**On Bundle Install: Config.yml not found, copy config.example.yml to config.yml. and modify it etc.**
+
+Cause: There is a new directory system with the Gemify version of SiriProxy. 
+
+Solution: Your config(.example).yml and your Certificates(.key and .pass) are stored in ~/.siriproxy/ instead of in your actual siriproxy folder. This allows the project to be global and a gem. Modify the config.yml in that directory and rerun bundle install
