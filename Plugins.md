@@ -58,6 +58,9 @@ Video: Coming Soon
 
 Source: [https://github.com/parm289/SiriProxy-SiriTunes](https://github.com/parm289/SiriProxy-SiriTunes)
 
+**joshua stein's Ecobee Thermostat Plugin**  
+Source: [https://github.com/jcs/siriproxy-ecobee](https://github.com/jcs/siriproxy-ecobee)	
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
