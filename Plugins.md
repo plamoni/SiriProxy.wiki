@@ -52,7 +52,7 @@ Video: [http://www.youtube.com/watch?v=eChSxAxcxUE](http://www.youtube.com/watch
 
 **Bikr's Launcher Plugin**  
 Source: [https://github.com/bikr/siriproxy-launcher](https://github.com/bikr/siriproxy-launcher)	
-Video: Coming Soon  
+Video: [http://www.youtube.com/watch?v=JOi_e_k6I1w](http://www.youtube.com/watch?v=JOi_e_k6I1w)  
 
 **vic10us's Meaning of Life Plugin**  
 Source: [https://github.com/vic10us/siriproxy-meaningoflife](https://github.com/vic10us/siriproxy-meaningoflife)	
