@@ -68,5 +68,5 @@ There's no source available for these plugins, or they are designed with the leg
 **Ninja0091's Dreambox plugin**   
 Video: [http://www.youtube.com/watch?v=jke2bl7Vkbo](http://www.youtube.com/watch?v=jke2bl7Vkbo)
 
-** todd treece's arduino remote plugin**   
+**todd treece's arduino remote plugin**   
 Video: [http://vimeo.com/32891123](http://vimeo.com/32891123)  
