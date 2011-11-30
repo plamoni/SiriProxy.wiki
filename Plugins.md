@@ -54,6 +54,10 @@ Video: [http://www.youtube.com/watch?v=eChSxAxcxUE](http://www.youtube.com/watch
 Source: [https://github.com/bikr/siriproxy-launcher](https://github.com/bikr/siriproxy-launcher)	
 Video: Coming Soon  
 
+**vic10us's Meaning of Life Plugin**  
+Source: [https://github.com/vic10us/siriproxy-meaningoflife](https://github.com/vic10us/siriproxy-meaningoflife)	
+Video: Coming Soon  
+
 **[Windows Only!] iTunes Plugin (Parm289)**
 
 Source: [https://github.com/parm289/SiriProxy-SiriTunes](https://github.com/parm289/SiriProxy-SiriTunes)
