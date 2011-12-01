@@ -1,5 +1,6 @@
+#API Todos
 
-# Cora 
+## Cora 
 *These will be expose in Cora and then overridden in SiriProxy*
 ### Rich Response
 In cora this would return plain text and links to images. In SiriProxy this will return a WolframAlpha view with the given text and images.
@@ -29,7 +30,7 @@ show_map loc, optionHash # A Cora::Location object, or maybe just a hash
 ```
 
 
-# SiriProxy
+## SiriProxy
 *These will not be available in Cora*
 ###SMS & Email Snippets 
 Shows an SMS or Email Snippet, like you see when confirming an email/sms.
@@ -38,7 +39,7 @@ show_sms recipiants: ['Person 1', 'Person 2'], message: "Hello!" # other options
 show_email recipiants: ['Person 1', 'Person 2'], subject: "A subjec", message: "Hello!" # other options may be exposed as well depending on what is available
 ```
 
-# To Discuss
+## To Discuss
 ### Buttons
 Need to allow for both on-phone and on-proxy commands. On phone commands are things like launching browser, calling a number, etc. On server commands would provide a callback to the plugin.
 
