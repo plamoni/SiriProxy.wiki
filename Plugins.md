@@ -71,6 +71,12 @@ Video: [http://www.flickr.com/photos/symmetricalism/6433367985/](http://www.flic
 This simple & fully customizable pluging for SiriProxy permits to launch any App and any other terminal command from Siri.
 Source: [https://github.com/timetravel0/RemoteExecution-SiriProxy](https://github.com/timetravel0/RemoteExecution-SiriProxy)	
 
+**Squeezebox Plugin (mvilrokx)**   
+Control your squeezebox player with Siri
+
+Source: [https://github.com/mvilrokx/siriproxy-squeezebox](https://github.com/mvilrokx/siriproxy-squeezebox)  
+Video: [http://www.youtube.com/watch?v=gij8Af9n4a0](http://www.youtube.com/watch?v=gij8Af9n4a0)
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
