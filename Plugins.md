@@ -77,6 +77,11 @@ Control your squeezebox player with Siri
 Source: [https://github.com/mvilrokx/siriproxy-squeezebox](https://github.com/mvilrokx/siriproxy-squeezebox)  
 Video: [http://www.youtube.com/watch?v=gij8Af9n4a0](http://www.youtube.com/watch?v=gij8Af9n4a0)
 
+** (Mac Only) Mac and iTunes Control (Loris1634) **
+Simple Siri plugin for Siri permits to do whatever you want on your Mac and also to control iTunes. Just add commands (like osascript) on the .rb file to use them.
+Source: [https://github.com/Loris1634/Siri-Macintosh]
+Video: [http://www.youtube.com/watch?v=O-OxIp8btxs]
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
