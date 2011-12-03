@@ -78,9 +78,10 @@ Source: [https://github.com/mvilrokx/siriproxy-squeezebox](https://github.com/mv
 Video: [http://www.youtube.com/watch?v=gij8Af9n4a0](http://www.youtube.com/watch?v=gij8Af9n4a0)
 
 **(Mac only) Mac and iTunes control (loris1634)**  
-Simple Siri plugin for Siri permits to do whatever you want on your Mac and also to control iTunes. Just add commands (like osascript) on the .rb file to use them.
-Source: [https://github.com/Loris1634/Siri-Macintosh]
-Video: [http://www.youtube.com/watch?v=O-OxIp8btxs]
+Simple Siri plugin permits to do whatever you can on your Mac and also to control iTunes. Just add commands (like osascript commandes) on the .rb file to use them.
+
+Source: [https://github.com/Loris1634/Siri-Macintosh](https://github.com/Loris1634/Siri-Macintosh)  
+Video: [http://www.youtube.com/watch?v=O-OxIp8btxs](http://www.youtube.com/watch?v=O-OxIp8btxs)
 
 ###Other Plugin Videos
 
