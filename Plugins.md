@@ -21,6 +21,11 @@ Gets hockey scores and reads them back to you!
 Source: [https://github.com/senmu/SiriProxy/tree/hockeyscores](https://github.com/senmu/SiriProxy/tree/hockeyscores)  
 Video: [http://vimeo.com/32431965](http://vimeo.com/32431965)
 
+**iTunes and Mac Control (ian mcdowell)**
+Controls iTunes playback as well as opening and closing apps, spotlight search, open web sites, and much more!
+Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/SiriProxy/)
+Video: [http://www.youtube.com/watch?v=Q4jakuQqmO0](http://www.youtube.com/watch?v=Q4jakuQqmO0)
+
 **IMDB Plugin (parm289)**
 
 Gives Siri access to the ratings, cast members, and release dates of every movie/TV show on IMDB.  Ask her "Should I see ____?" and she'll even give you a personal recommendation based on the movie/show's rating!
