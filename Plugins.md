@@ -21,10 +21,10 @@ Gets hockey scores and reads them back to you!
 Source: [https://github.com/senmu/SiriProxy/tree/hockeyscores](https://github.com/senmu/SiriProxy/tree/hockeyscores)  
 Video: [http://vimeo.com/32431965](http://vimeo.com/32431965)
 
-**iTunes and Mac Control (ian mcdowell)**
-Controls iTunes playback as well as opening and closing apps, spotlight search, open web sites, and much more!
+**iTunes and Mac Control (Ian McDowell)**   
+Controls iTunes playback as well as opening and closing apps, opening websites, spotlight searches, and much more!
 
-Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/SiriProxy/)
+Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/SiriProxy/)  
 Video: [http://www.youtube.com/watch?v=Q4jakuQqmO0](http://www.youtube.com/watch?v=Q4jakuQqmO0)
 
 **IMDB Plugin (parm289)**
