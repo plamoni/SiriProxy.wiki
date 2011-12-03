@@ -89,6 +89,12 @@ Simple Siri plugin permits to do whatever you can on your Mac and also to contro
 Source: [https://github.com/Loris1634/Siri-Macintosh](https://github.com/Loris1634/Siri-Macintosh)  
 Video: [http://www.youtube.com/watch?v=O-OxIp8btxs](http://www.youtube.com/watch?v=O-OxIp8btxs)
 
+**Nest Learning Thermostat Plugin (chilitechno)**
+
+Control your Nest learning thermostat with Siri - based off the SiriProxy-Thermostat code, modified to accomodate nest.com json api calls. 
+
+Source: [https://github.com/chilitechno/SiriProxy-NestLearningThermostat](https://github.com/chilitechno/SiriProxy-NestLearningThermostat)
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
