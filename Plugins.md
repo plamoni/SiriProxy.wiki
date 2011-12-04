@@ -95,6 +95,10 @@ Control your Nest learning thermostat with Siri - based off the SiriProxy-Thermo
 
 Source: [https://github.com/chilitechno/SiriProxy-NestLearningThermostat](https://github.com/chilitechno/SiriProxy-NestLearningThermostat)
 
+**Matsimitsu's Trakt.tv calendar Plugin**  
+Source: [https://github.com/matsimitsu/SiritTrakt](https://github.com/matsimitsu/SiritTrakt)	
+Video: [http://www.youtube.com/watch?v=Utu9o5WG1d0](http://www.youtube.com/watch?v=Utu9o5WG1d0)  
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
@@ -103,4 +107,5 @@ There's no source available for these plugins, or they are designed with the leg
 Video: [http://www.youtube.com/watch?v=jke2bl7Vkbo](http://www.youtube.com/watch?v=jke2bl7Vkbo)
 
 **todd treece's arduino remote plugin**   
-Video: [http://vimeo.com/32891123](http://vimeo.com/32891123)  
+Video: [http://vimeo.com/32891123](http://vimeo.com/32891123)
+ 
