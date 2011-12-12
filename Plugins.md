@@ -106,6 +106,15 @@ Source: [https://github.com/rosswaycaster/SiriProxy-Facebook](https://github.com
 
 Video: [http://www.youtube.com/watch?v=8Qsms2jFOdg](http://www.youtube.com/watch?v=8Qsms2jFOdg)
 
+**Shabbir's Facebook status update Plugin**
+
+Say "Facebook update" and a message and you will be able to post is as your status.
+
+Source: [https://github.com/shabbirv/SiriProxy-Facebookstatus](https://github.com/shabbirv/SiriProxy-Facebookstatus)
+
+Video: [http://www.youtube.com/watch?v=WH8FHkApstc](http://www.youtube.com/watch?v=WH8FHkApstc)
+
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
