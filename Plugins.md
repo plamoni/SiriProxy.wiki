@@ -114,6 +114,37 @@ Source: [https://github.com/shabbirv/SiriProxy-Facebookstatus](https://github.co
 
 Video: [http://www.youtube.com/watch?v=WH8FHkApstc](http://www.youtube.com/watch?v=WH8FHkApstc)
 
+**European Yelp Search Plugin (muhkuh0815) - in German**
+
+you need an free yelp-api key, then you can search Yelp and Siri shows the results in the map. 
+("almost" like the the US-Siri)
+
+Source: [https://github.com/muhkuh0815/siriproxy-Eyelp](https://github.com/muhkuh0815/siriproxy-Eyelp)
+
+Pictures (new Yelp-API version): [http://imageshack.us/photo/my-images/859/img0048vb.jpg/](http://imageshack.us/photo/my-images/859/img0048vb.jpg/)
+
+[http://imageshack.us/photo/my-images/836/img0049xp.jpg/](http://imageshack.us/photo/my-images/836/img0049xp.jpg/)
+
+Video (old Version without ResultList): [http://www.youtube.com/watch?v=sl726h6HckQ](http://www.youtube.com/watch?v=sl726h6HckQ)
+
+**Lottery Numbers Plugin (muhkuh0815) - in German**
+
+reads the latest Austrian (6aus45) and German (6aus49) Lottery Numbers.
+
+Source: [https://github.com/muhkuh0815/SiriProxy-Lotto](https://github.com/muhkuh0815/SiriProxy-Lotto)
+
+Video: [http://www.youtube.com/watch?v=Q6sedYlee1Q](http://www.youtube.com/watch?v=Q6sedYlee1Q)
+
+
+**TV Program Plugin (muhkuh0815) - in German**
+
+reads the Austrian TV Program for DVB-T Channels (from the texxas rss feed). ask for current and evening program
+
+Source: [https://github.com/muhkuh0815/SiriProxy-TV](https://github.com/muhkuh0815/SiriProxy-TV)
+
+Video: [http://www.youtube.com/watch?v=mTi9EC0M6Hw](http://www.youtube.com/watch?v=mTi9EC0M6Hw)
+
+
 
 ###Other Plugin Videos
 
