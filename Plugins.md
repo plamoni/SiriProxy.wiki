@@ -70,7 +70,11 @@ Video: [http://www.youtube.com/watch?v=eChSxAxcxUE](http://www.youtube.com/watch
 
 **Bikr's Launcher Plugin**  
 Source: [https://github.com/bikr/siriproxy-launcher](https://github.com/bikr/siriproxy-launcher)	
-Video: [http://www.youtube.com/watch?v=JOi_e_k6I1w](http://www.youtube.com/watch?v=JOi_e_k6I1w)  
+Video: [http://www.youtube.com/watch?v=JOi_e_k6I1w](http://www.youtube.com/watch?v=JOi_e_k6I1w)
+
+**mrmosconi's TiVo Plugin**  
+Source: [https://github.com/mrmosconi/siriproxy-tivo] (https://github.com/mrmosconi/siriproxy-tivo)
+Video: [http://youtu.be/z5uzQK3tiU4](http://youtu.be/z5uzQK3tiU4)   
 
 **vic10us's Meaning of Life Plugin**  
 Source: [https://github.com/vic10us/siriproxy-meaningoflife](https://github.com/vic10us/siriproxy-meaningoflife)	
