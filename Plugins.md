@@ -137,11 +137,7 @@ you need an free yelp-api key, then you can search Yelp and Siri shows the resul
 
 Source: [https://github.com/muhkuh0815/siriproxy-Eyelp](https://github.com/muhkuh0815/siriproxy-Eyelp)
 
-Pictures (new Yelp-API version): [http://imageshack.us/photo/my-images/859/img0048vb.jpg/](http://imageshack.us/photo/my-images/859/img0048vb.jpg/)
-
-[http://imageshack.us/photo/my-images/836/img0049xp.jpg/](http://imageshack.us/photo/my-images/836/img0049xp.jpg/)
-
-Video (old Version without ResultList): [http://www.youtube.com/watch?v=sl726h6HckQ](http://www.youtube.com/watch?v=sl726h6HckQ)
+Video: [http://www.youtube.com/watch?v=C3Qf9IKxoWQ](http://www.youtube.com/watch?v=C3Qf9IKxoWQ)
 
 **Lottery Numbers Plugin (muhkuh0815) - in German**
 
