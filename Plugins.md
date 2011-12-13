@@ -27,6 +27,12 @@ Controls iTunes playback as well as opening and closing apps, opening websites, 
 Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/SiriProxy/)  
 Video: [http://www.youtube.com/watch?v=Q4jakuQqmO0](http://www.youtube.com/watch?v=Q4jakuQqmO0)
 
+**Google Voice Plugin (Ian McDowell)**   
+Simply allows you to send texts using your google voice account!
+
+Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/SiriProxy/)  
+Video: [http://www.youtube.com/watch?v=Q4jakuQqmO0](http://www.youtube.com/watch?v=Q4jakuQqmO0)
+
 **IMDB Plugin (parm289)**
 
 Gives Siri access to the ratings, cast members, and release dates of every movie/TV show on IMDB.  Ask her "Should I see ____?" and she'll even give you a personal recommendation based on the movie/show's rating!
