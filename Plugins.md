@@ -24,13 +24,19 @@ Video: [http://vimeo.com/32431965](http://vimeo.com/32431965)
 **iTunes and Mac Control (Ian McDowell)**   
 Controls iTunes playback as well as opening and closing apps, opening websites, spotlight searches, and much more!
 
-Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/SiriProxy/)  
+Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/siriproxy-computer/)  
 Video: [http://www.youtube.com/watch?v=Q4jakuQqmO0](http://www.youtube.com/watch?v=Q4jakuQqmO0)
 
 **Google Voice Plugin (Ian McDowell)**   
 Simply allows you to send texts using your google voice account!
 
-Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/SiriProxy/)  
+Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/siriproxy-googlevoice/)  
+Video: [http://www.youtube.com/watch?v=Q4jakuQqmO0](http://www.youtube.com/watch?v=Q4jakuQqmO0)
+
+**Wake-On-LAN Plugin (Ian McDowell)**   
+Wake up other computers using this plugin. Configure in the config.csv file.
+
+Source: [https://github.com/IMcD23/SiriProxy/](https://github.com/IMcD23/siriproxy-wakeonlan/)  
 Video: [http://www.youtube.com/watch?v=Q4jakuQqmO0](http://www.youtube.com/watch?v=Q4jakuQqmO0)
 
 **IMDB Plugin (parm289)**
