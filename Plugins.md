@@ -14,7 +14,7 @@ Replicates the functionality of http://www.oracleofbacon.org
 
 Source: https://github.com/rakusu/siriproxy-bacon
 
-Video: Coming Soon!
+Video: http://youtu.be/XdcMmfzbaNw
 
 **Twitter (netpro2k)**
 Teaches Siri how to tweet
