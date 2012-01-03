@@ -9,6 +9,7 @@ Video: http://www.youtube.com/watch?v=AN6wy0keQqo
 Source: https://github.com/plamoni/SiriProxy-Thermostat
 
 **Oracle of Bacon (Fulvio Cusumano)**
+
 Replicates the functionality of http://www.oracleofbacon.org
 Source: https://github.com/rakusu/siriproxy-bacon
 Video: Coming Soon!
