@@ -11,7 +11,9 @@ Source: https://github.com/plamoni/SiriProxy-Thermostat
 **Oracle of Bacon (Fulvio Cusumano)**
 
 Replicates the functionality of http://www.oracleofbacon.org
+
 Source: https://github.com/rakusu/siriproxy-bacon
+
 Video: Coming Soon!
 
 **Twitter (netpro2k)**
