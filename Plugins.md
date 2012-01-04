@@ -16,6 +16,12 @@ Source: https://github.com/rakusu/siriproxy-bacon
 
 Video: http://youtu.be/XdcMmfzbaNw
 
+**Random PunchFork Recipe Generator (Fulvio Cusumano)**
+
+Returns a random recipe from the PunchFork API.
+
+Source: https://github.com/rakusu/siriproxy-punchfork
+
 **Twitter (netpro2k)**
 Teaches Siri how to tweet
 
