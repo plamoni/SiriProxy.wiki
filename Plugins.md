@@ -58,11 +58,17 @@ Gives Siri access to the ratings, cast members, and release dates of every movie
 
 Source: https://github.com/parm289/SiriProxy-SiriIMDB
 
-**That's What She Said (johnbaker)**
+**That's What She Said (johnbaker)**	
 Responds with "That's what she said!" when appropriate.
 
 Source: https://github.com/johnbaker/SiriProxy-ThatsWhatSheSaid  
 Video: http://www.youtube.com/watch?v=p4LamngB070
+
+
+**Niranda's NiraProxy plugin**	
+A SiriProxy plugin for NiraProxy. NiraProxy is an awesome, external Artificial-Intelligence-Source.	
+	
+Source: https://github.com/Niranda/SiriProxy-NiraProxy
 
 
 **Simon Maddox's Spotify plugin**  
