@@ -169,6 +169,12 @@ Video: http://www.youtube.com/watch?v=mTi9EC0M6Hw
 Source: https://github.com/toddtreece/siriproxy-arduino  
 Video: http://vimeo.com/32891123
 
+**iDarkside's HomeSeer With TenHSserver Plugin**
+
+Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
+
+Source:https://github.com/idarkside/SiriLights
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
