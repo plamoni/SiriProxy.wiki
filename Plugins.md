@@ -180,6 +180,14 @@ Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
 
 Source:https://github.com/idarkside/SiriLights
 
+**brainwave9's XBMC Plugin**
+
+Controls Your XBMC Media Center
+
+Source:https://github.com/brainwave9/SiriProxy-XBMC
+
+Video: http://www.youtube.com/watch?v=7fQSLhLnNzo
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
