@@ -12,8 +12,7 @@ Source: https://github.com/plamoni/SiriProxy-Thermostat
 
 Replicates the functionality of http://www.oracleofbacon.org
 
-Source: https://github.com/rakusu/siriproxy-bacon
-
+Source: https://github.com/rakusu/siriproxy-bacon  
 Video: http://youtu.be/XdcMmfzbaNw
 
 **Random PunchFork Recipe Generator (Fulvio Cusumano)**
