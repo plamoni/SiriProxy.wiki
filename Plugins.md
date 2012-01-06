@@ -206,3 +206,9 @@ There's no source available for these plugins, or they are designed with the leg
 
 **Ninja0091's Dreambox plugin**   
 Video: http://www.youtube.com/watch?v=jke2bl7Vkbo
+
+**ay00's NFL scores plugin** 
+Video: http://youtu.be/LkTErbIQAVk
+
+**ay00's RedditReader plugin**
+Video: http://www.youtube.com/watch?v=XZymkDTNizQ
