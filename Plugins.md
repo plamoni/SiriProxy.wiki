@@ -8,6 +8,12 @@ This is an example plugin that shows some simple plugin concepts. Check it out i
 Video: http://www.youtube.com/watch?v=AN6wy0keQqo  
 Source: https://github.com/plamoni/SiriProxy-Thermostat
 
+**Horoscope, Siri style! (Fulvio Cusumano)**
+
+Ask Siri what your horoscope is and she'll tell you.
+
+Source: https://github.com/rakusu/siriproxy-horoscope
+
 **Oracle of Bacon (Fulvio Cusumano)**
 
 Replicates the functionality of http://www.oracleofbacon.org
