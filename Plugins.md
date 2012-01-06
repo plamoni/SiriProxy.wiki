@@ -188,6 +188,12 @@ Source:https://github.com/brainwave9/SiriProxy-XBMC
 
 Video: http://www.youtube.com/watch?v=7fQSLhLnNzo
 
+**Hoopty3's Universal Devices ISY-99i Plugin**
+
+Controls your ISY-99i controlled home automation system
+
+Source:https://github.com/hoopty3/siriproxy-isy99i
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
