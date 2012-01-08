@@ -8,6 +8,12 @@ This is an example plugin that shows some simple plugin concepts. Check it out i
 Video: http://www.youtube.com/watch?v=AN6wy0keQqo  
 Source: https://github.com/plamoni/SiriProxy-Thermostat
 
+**Tattslotto, Siri style! (Fulvio Cusumano)**
+
+Ask Siri what the Australian Tattslotto numbers are.
+
+Source: https://github.com/rakusu/siriproxy-lotto
+
 **Horoscope, Siri style! (Fulvio Cusumano)**
 
 Ask Siri what your horoscope is and she'll tell you.
