@@ -2,12 +2,6 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
-**The Original RadioThermostat Thermostat plugin**  
-This is an example plugin that shows some simple plugin concepts. Check it out if you want a template for building your own plugin aside from the included example plugin.
-
-Video: http://www.youtube.com/watch?v=AN6wy0keQqo  
-Source: https://github.com/plamoni/SiriProxy-Thermostat
-
 **Tattslotto, Siri style! (Fulvio Cusumano)**
 
 Ask Siri what the Australian Tattslotto numbers are.
@@ -32,6 +26,12 @@ Video: http://youtu.be/XdcMmfzbaNw
 Returns a random recipe from the PunchFork API.
 
 Source: https://github.com/rakusu/siriproxy-punchfork
+
+**The Original RadioThermostat Thermostat plugin**  
+This is an example plugin that shows some simple plugin concepts. Check it out if you want a template for building your own plugin aside from the included example plugin.
+
+Video: http://www.youtube.com/watch?v=AN6wy0keQqo  
+Source: https://github.com/plamoni/SiriProxy-Thermostat
 
 **Twitter (netpro2k)**
 Teaches Siri how to tweet
