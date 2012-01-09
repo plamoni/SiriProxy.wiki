@@ -181,6 +181,12 @@ reads the Austrian TV Program for DVB-T Channels (from the texxas rss feed). ask
 Source: https://github.com/muhkuh0815/SiriProxy-TV  
 Video: http://www.youtube.com/watch?v=mTi9EC0M6Hw
 
+**Wien-Helper Plugin (muhkuh0815) - in German - works only in Vienna/Austria**
+
+allows you to search for public restrooms, police stations, drinking fountains, free WiFi Spots and Taxis in Vienna/Austria. more data will be implemented (hospitals, Mistplätze, playgrounds, ...) 
+
+Source: https://github.com/muhkuh0815/SiriProxy-Wienhelper  
+
 **todd treece's arduino remote plugin**
 
 Source: https://github.com/toddtreece/siriproxy-arduino  
