@@ -1,7 +1,8 @@
 Here's a list of plugins that people have created, along with their sources and demo videos when available:
 
 ###Current Plugins
-** Magic 8 Ball (Ponyboy47)
+
+** Magic 8 Ball (Ponyboy47)**
 
 Use Siri as a Magic 8 Ball
 
