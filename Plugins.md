@@ -1,6 +1,11 @@
 Here's a list of plugins that people have created, along with their sources and demo videos when available:
 
 ###Current Plugins
+** Magic 8 Ball (Ponyboy47)
+
+Use Siri as a Magic 8 Ball
+
+Source: https://github.com/Ponyboy47/siriproxy-magic8ball
 
 **Tattslotto, Siri style! (Fulvio Cusumano)**
 
