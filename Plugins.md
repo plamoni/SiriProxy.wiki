@@ -2,6 +2,12 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**KNX Home Automation Control Plugin (Edson Alves Junior)**
+
+Use Siri to control a KNX Home Automation (Requires a KNXnet/IP Tunneling device and the use of the Calimero API (https://github.com/edsonaj/KNX-Control-with-Calimero-API)
+
+Source: https://github.com/edsonaj/siriproxy-knx
+
 **Magic 8 Ball (Ponyboy47)**
 
 Use Siri as a Magic 8 Ball
