@@ -62,7 +62,7 @@ Controls iTunes playback as well as opening and closing apps, opening websites, 
 
 Source: https://github.com/IMcD23/siriproxy-computer/  
 Video: http://www.youtube.com/watch?v=Q4jakuQqmO0
-
+Video:
 **Google Voice Plugin (Ian McDowell)**   
 Simply allows you to send texts using your google voice account!
 
@@ -229,6 +229,7 @@ Source:https://github.com/hoopty3/siriproxy-isy99i
 Reads out latest/live scores for NFL football games.
 
 Source: https://github.com/ay00/SiriProxy-NFL
+
 Video: http://youtu.be/LkTErbIQAVk
 
 **ay00's NBA scores plugin** 
@@ -236,6 +237,7 @@ Video: http://youtu.be/LkTErbIQAVk
 Reads out latest/live scores for NBA basketball games, as well as the channel it's on (when available).
 
 Source: https://github.com/ay00/SiriProxy-NBA
+
 Video: http://youtu.be/rzuSJy5jJtQ
 
 **ay00's NHL scores plugin** 
@@ -243,6 +245,7 @@ Video: http://youtu.be/rzuSJy5jJtQ
 Reads out latest/live scores for NHL hockey games.
 
 Source: https://github.com/ay00/SiriProxy-NHL
+
 Video: coming soon
 
 ###Other Plugin Videos
