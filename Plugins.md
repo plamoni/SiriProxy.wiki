@@ -157,11 +157,13 @@ Source: https://github.com/chilitechno/SiriProxy-NestLearningThermostat
 Source: https://github.com/matsimitsu/SiritTrakt  
 Video: http://www.youtube.com/watch?v=Utu9o5WG1d0
 
-**TheKleini666's Facebook for siri Plugin**
+
+**TheKleini666's Facebook for siri Plugin**  
 It's a facebook plugin for siri with many commands (e.g. send status, my facebook friends, check facebook notifications, and much more).
 
-Source: https://github.com/TheKleini666/Siriproxy-sirifacebook
+Source: https://github.com/TheKleini666/Siriproxy-sirifacebook  
 Video: http://www.youtube.com/watch?v=QmHDc-YZhzc
+
 
 **Ross Waycaster's Facebook Plugin**
 
