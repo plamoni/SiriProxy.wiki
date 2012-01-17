@@ -211,11 +211,11 @@ Source: https://github.com/muhkuh0815/SiriProxy-Wienhelper
 Source: https://github.com/toddtreece/siriproxy-arduino  
 Video: http://vimeo.com/32891123
 
-**iDarkside's HomeSeer With TenHSserver Plugin**
+**iDarkside's HomeSeer With TenHSserver Plugin**UPDATED**
 
 Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
 
-Source:https://github.com/idarkside/SiriLights
+Source:https://github.com/idarkside/siriproxy-sirilights
 
 **brainwave9's XBMC Plugin**
 
