@@ -2,6 +2,12 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**iDarkside's HomeSeer With TenHSserver Plugin**UPDATED**
+
+Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
+
+Source:https://github.com/idarkside/siriproxy-sirilights
+
 **KNX Home Automation Control Plugin (Edson Alves Junior)**
 
 Use Siri to control a KNX Home Automation (Requires a KNXnet/IP Tunneling device and the use of the Calimero API (https://github.com/edsonaj/KNX-Control-with-Calimero-API)
@@ -210,12 +216,6 @@ Source: https://github.com/muhkuh0815/SiriProxy-Wienhelper
 
 Source: https://github.com/toddtreece/siriproxy-arduino  
 Video: http://vimeo.com/32891123
-
-**iDarkside's HomeSeer With TenHSserver Plugin**UPDATED**
-
-Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
-
-Source:https://github.com/idarkside/siriproxy-sirilights
 
 **brainwave9's XBMC Plugin**
 
