@@ -2,7 +2,7 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
-**iDarkside's HomeSeer With TenHSserver Plugin
+**iDarkside's HomeSeer With TenHSserver Plugin**
 
 Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
 
