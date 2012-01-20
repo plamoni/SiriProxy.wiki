@@ -86,6 +86,7 @@ Video: http://www.youtube.com/watch?v=Q4jakuQqmO0
 Gives Siri access to the ratings, cast members, and release dates of every movie/TV show on IMDB.  Ask her "Should I see ____?" and she'll even give you a personal recommendation based on the movie/show's rating!
 
 Source: https://github.com/parm289/SiriProxy-SiriIMDB
+FRENCH : https://github.com/Treenity/SiriProxy-SiriIMDB/tree/
 
 **That's What She Said (johnbaker)**	
 Responds with "That's what she said!" when appropriate.
@@ -188,7 +189,8 @@ Video: http://www.youtube.com/watch?v=WH8FHkApstc
 you need an free yelp-api key, then you can search Yelp and Siri shows the results in the map. 
 ("almost" like the the US-Siri)
 
-Source: https://github.com/muhkuh0815/siriproxy-Eyelp  
+Source: https://github.com/muhkuh0815/siriproxy-Eyelp
+FRENCH : https://github.com/Treenity/siriproxy-Eyelp  
 Video: http://www.youtube.com/watch?v=C3Qf9IKxoWQ
 
 **Lottery Numbers Plugin (muhkuh0815) - in German**
