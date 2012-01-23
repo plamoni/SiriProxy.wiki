@@ -4,7 +4,7 @@ Here's a list of plugins that people have created, along with their sources and 
 
 **Siri controlled TV (Fulvio Cusumano)**
 
-Using an Arduino and Xbee modules to send serial commands to an Arduino development board.
+Using an Arduino and Xbee modules to send serial commands that transmit raw remote codes to a TV.
 
 The Arduino on the receiving end has an Xbee Shield with an Xbee module that is used to process the serial packets in order to transmit the associated raw remote code. The transmission of raw remote codes is sent using a 38khz Infrared LED hooked up to a PWM pin on the Arduino board. Original remote codes are decoded using an IR receiver diode and saved to a header file along side the Arduino sketch code.
 
