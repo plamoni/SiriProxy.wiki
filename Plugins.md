@@ -2,6 +2,16 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**Siri controlled TV (Fulvio Cusumano)**
+
+Using an Arduino and Xbee modules to send serial commands to an Arduino development board.
+
+The Arduino on the receiving end has an Xbee Shield with an Xbee module that is used to process the serial packets in order to transmit the associated raw remote code. The transmission of raw remote codes is sent using a 38khz Infrared LED hooked up to a PWM pin on the Arduino board. Original remote codes are decoded using an IR receiver diode and saved to a header file along side the Arduino sketch code.
+
+Source: https://github.com/rakusu/SiriProxy-TV-Control
+
+Video: http://www.youtube.com/watch?v=fuLGZBZEL1k
+
 **iDarkside's HomeSeer With TenHSserver Plugin**
 
 Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
