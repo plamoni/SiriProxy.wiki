@@ -14,6 +14,12 @@ Use Siri to control a KNX Home Automation (Requires a KNXnet/IP Tunneling device
 
 Source: https://github.com/edsonaj/siriproxy-knx
 
+**Heads or Tails (Ponyboy47)**
+
+Just another super simple plugin to make things more convenient
+
+Source: https://github.com/Ponyboy47/siriproxy-headsortails
+
 **Magic 8 Ball (Ponyboy47)**
 
 Use Siri as a Magic 8 Ball
