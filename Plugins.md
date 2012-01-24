@@ -10,7 +10,7 @@ The Arduino on the receiving end has an Xbee Shield with an Xbee module that is 
 
 Source: https://github.com/rakusu/SiriProxy-TV-Control
 
-Video: http://www.youtube.com/watch?v=fuLGZBZEL1k
+Video: http://youtu.be/wrGd0kQxRDM
 
 **iDarkside's HomeSeer With TenHSserver Plugin**
 
