@@ -2,6 +2,12 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**Cleverbot (Ponyboy47)**
+
+Talk to Google's Cleverbot AI using Siri!
+
+Source: https://github.com/Ponyboy47/siriproxy-cleverbot
+
 **Siri controlled TV (Fulvio Cusumano)**
 
 Using an Arduino and Xbee modules to send serial commands that transmit raw remote codes to a TV.
