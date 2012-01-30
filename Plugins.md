@@ -1,4 +1,4 @@
-**Siri Proxy Calc!**
+**Siri Proxy Calc (muhkuh0815)**
 
 Source: https://github.com/muhkuh0815/SiriProxy-Calc
 
