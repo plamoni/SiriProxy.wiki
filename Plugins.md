@@ -2,6 +2,14 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**Asiri - Multi-Langue Plugin using Google Speech API (Abdulrahman Saleh Alotaiba)**
+
+Let Siri speak your language with Asiri. Thanks to Google speech recognition service, Asiri can be configured to speak any language that is supported by Google.
+
+Source: https://github.com/alotaiba/SiriProxy-Asiri
+
+Video: http://www.youtube.com/watch?v=tCySpho-2yc
+
 **Cleverbot (Ponyboy47)**
 
 Talk to Google's Cleverbot AI using Siri!
