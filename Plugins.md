@@ -18,12 +18,6 @@ Source: https://github.com/alotaiba/SiriProxy-Asiri
 
 Video: http://www.youtube.com/watch?v=tCySpho-2yc
 
-**Cleverbot (Ponyboy47)**
-
-Talk to Google's Cleverbot AI using Siri!
-
-Source: https://github.com/Ponyboy47/siriproxy-cleverbot
-
 **Siri controlled TV (Fulvio Cusumano)**
 
 Using an Arduino and Xbee modules to send serial commands that transmit raw remote codes to a TV.
@@ -45,6 +39,12 @@ Source:https://github.com/idarkside/siriproxy-sirilights
 Use Siri to control a KNX Home Automation (Requires a KNXnet/IP Tunneling device and the use of the Calimero API (https://github.com/edsonaj/KNX-Control-with-Calimero-API)
 
 Source: https://github.com/edsonaj/siriproxy-knx
+
+**Cleverbot (Ponyboy47)**
+
+Talk to Google's Cleverbot AI using Siri!
+
+Source: https://github.com/Ponyboy47/siriproxy-cleverbot
 
 **Heads or Tails (Ponyboy47)**
 
