@@ -4,8 +4,14 @@ Here's a list of plugins that people have created, along with their sources and 
 ###Current Plugins
 
 
+**Google Voice SMS**
+
+Send text messages and read text messages from your Google Voice account using Siri.
+
+Source: https://github.com/Ponyboy47/siriproxy-googlevoice
 
 **Siri Proxy Calc (muhkuh0815)**
+
 Siri plugin -- Calculator in German.
 
 Source: https://github.com/muhkuh0815/SiriProxy-Calc
