@@ -12,7 +12,7 @@ Source: https://github.com/Ponyboy47/siriproxy-googlevoice
 
 **Siri Proxy Calc (muhkuh0815)**
 
-Siri plugin -- Calculator in German.
+Siri Plugin - Calculator in German.
 
 Source: https://github.com/muhkuh0815/SiriProxy-Calc
 
