@@ -4,7 +4,7 @@ Here's a list of plugins that people have created, along with their sources and 
 ###Current Plugins
 
 
-**Google Voice SMS**
+**Google Voice SMS (Ponyboy47)**
 
 Send text messages and read text messages from your Google Voice account using Siri.
 
