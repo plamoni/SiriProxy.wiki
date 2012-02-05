@@ -16,7 +16,7 @@ Siri Plugin - Calculator in German.
 
 Source: https://github.com/muhkuh0815/SiriProxy-Calc
 
-**Asiri - Multi-Langue Plugin using Google Speech API (Abdulrahman Saleh Alotaiba)**
+**Asiri - Multi-Language Plugin using Google Speech API (Abdulrahman Saleh Alotaiba)**
 
 Let Siri speak your language with Asiri. Thanks to Google speech recognition service, Asiri can be configured to speak any language that is supported by Google.
 
