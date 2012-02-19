@@ -4,12 +4,6 @@ Here's a list of plugins that people have created, along with their sources and 
 ###Current Plugins
 
 
-**Google Voice SMS (Ponyboy47)**
-
-Send text messages and read text messages from your Google Voice account using Siri.
-
-Source: https://github.com/Ponyboy47/siriproxy-googlevoice
-
 **Siri Proxy Calc (muhkuh0815)**
 
 Siri Plugin - Calculator in German.
@@ -45,6 +39,12 @@ Source:https://github.com/idarkside/siriproxy-sirilights
 Use Siri to control a KNX Home Automation (Requires a KNXnet/IP Tunneling device and the use of the Calimero API (https://github.com/edsonaj/KNX-Control-with-Calimero-API)
 
 Source: https://github.com/edsonaj/siriproxy-knx
+
+**Google Voice SMS (Ponyboy47)**
+
+Send text messages and read text messages from your Google Voice account using Siri.
+
+Source: https://github.com/Ponyboy47/siriproxy-googlevoice
 
 **Cleverbot (Ponyboy47)**
 
