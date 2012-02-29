@@ -4,9 +4,15 @@ Here's a list of plugins that people have created, along with their sources and 
 ###Current Plugins
 
 
+**Siri Proxy quotation and facts plugin (muhkuh0815) - in German**
+
+let Siri say a random famous quotation or random useless fact - in German.
+
+Source: https://github.com/muhkuh0815/siriproxy-zitat
+
 **Siri Proxy Calc (muhkuh0815)**
 
-Siri Plugin - Calculator in German.
+Siri Plugin - basic Calculator in German.
 
 Source: https://github.com/muhkuh0815/SiriProxy-Calc
 
