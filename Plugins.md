@@ -311,12 +311,12 @@ Video: coming soon
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
 
-**JoepV's LightManager plugin**
-Control your JBmedia LightManager light (scenes)
+**JoepV's LightManager plugin**   
+Control your JBmedia LightManager light (scenes)   
 Video: http://www.youtube.com/watch?v=XZymkDTNizQ
 
 **Ninja0091's Dreambox plugin**   
 Video: http://www.youtube.com/watch?v=jke2bl7Vkbo
 
-**ay00's RedditReader plugin**
+**ay00's RedditReader plugin**   
 Video: http://www.youtube.com/watch?v=XZymkDTNizQ
