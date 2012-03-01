@@ -313,7 +313,7 @@ There's no source available for these plugins, or they are designed with the leg
 
 **JoepV's LightManager plugin**   
 Control your JBmedia LightManager light (scenes)   
-Video: http://www.youtube.com/watch?v=XZymkDTNizQ
+Video: http://www.youtube.com/watch?v=dO0sCHHAiyQ
 
 **Ninja0091's Dreambox plugin**   
 Video: http://www.youtube.com/watch?v=jke2bl7Vkbo
