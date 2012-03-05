@@ -65,6 +65,14 @@ There are two important things in the above statement. First, the `?:` in the gr
 
 And you said "how do I get to store" to Siri, it wouldn't match, because the regex would be looking for two spaces, one before the group and one after. Tricky and stupid stuff!
 
+## Passing configuration options to your plugin
+
+TODO
+
+## Making Siri remember things
+
+TODO
+
 ## Troubleshooting
 
 If you get this when starting up Siri proxy:
