@@ -74,3 +74,7 @@ Run this command to find out which programs are listening on port 443:
 Then get their PIDs (you probably only need to kill `ruby`) from the PID column and kill them with:
 
    sudo kill -9 xxxx
+
+
+
+This page is a work in progress. Feel free to edit it.
