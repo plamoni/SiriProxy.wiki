@@ -53,13 +53,13 @@ To specify multiple capture groups (test this by saying "siri proxy word hello n
 
     listen_for /siri proxy word ([a-z]*) number ([a-z]*)/i do |word, number|
 
-SUPER IMPORTANT NOTE: Why did we make "number" a letter group instead of digits? It's because nothing magic happens when you say a number. Siri will interpret you saying "three" as the word "three". The exception to this is if you say a string of numbers like "four five six" Siri will interpret that as "456". 
+SUPER IMPORTANT NOTE: Why did we make "`number`" a letter group instead of digits? It's because nothing magic happens when you say a number. Siri will interpret you saying "three" as the word "three". The exception to this is if you say a string of numbers like "four five six" Siri will interpret that as "456". 
 
 To specify optional words:
 
     listen_for /how do I get to(?: the)? store/i do
 
-There are two important things in the above statement. First, the ?: in the group means it will not capture, so you don't need to add a `|capture|` after the `do`. If you want to capture the optional word, remove the `?:`. The second important thing is the space is IN the capture group. If you just did this:
+There are two important things in the above statement. First, the `?:` in the group means it will not capture, so you don't need to add a `|capture|` after the `do`. If you want to capture the optional word, remove the `?:`. The second important thing is the space is IN the capture group. If you just did this:
 
     listen_for /how do I get to (?:the)? store/i do
 
