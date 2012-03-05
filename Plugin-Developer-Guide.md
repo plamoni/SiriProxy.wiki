@@ -37,6 +37,10 @@ Start up your Siri proxy server again with:
 
 Now test it out! Use your phone to say "hello siri proxy". If you get the correct response, it works! Congratulations!
 
+## Publishing your plugin for others to install
+
+Currently it is not documented anywhere how to do this. If you know how, please add it to this section. Otherwise, consider it impossible.
+
 ## Regex tips
 
 Ruby regexes are similar to other languages. If you are not familiar with a regular expression, go read up on it, because you won't be able to develop a plugin without that knowledge.
