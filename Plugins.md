@@ -3,6 +3,11 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**KlikAanKlikUit (InterTechno) and JBmedia LightManager plugin (Joep Verhaeg)**   
+Control your JBmedia LightManager light (scenes) to control KlikAanKlikUit (InterTechno) actuators.
+
+Source: https://github.com/joepv/SiriProxy-LightManager   
+Video: http://www.youtube.com/watch?v=dO0sCHHAiyQ    
 
 **Siri Proxy quotation and facts plugin (muhkuh0815) - in German**
 
@@ -310,10 +315,6 @@ Video: coming soon
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
-
-**JoepV's LightManager plugin**   
-Control your JBmedia LightManager light (scenes)   
-Video: http://www.youtube.com/watch?v=dO0sCHHAiyQ
 
 **Ninja0091's Dreambox plugin**   
 Video: http://www.youtube.com/watch?v=jke2bl7Vkbo
