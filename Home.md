@@ -1,5 +1,5 @@
 Welcome to the SiriProxy wiki!
 
-You're probably here to see the [commands](wiki/Commands) page. It's very helpful.
-
 Want to develop a plugin? Check out the [Plugin Developer Guide](wiki/Plugin%20Developer%20Guide)
+
+There is a [commands](wiki/Commands) page, but there's nothing on it right now. Feel free to edit it!
