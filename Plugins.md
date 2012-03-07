@@ -3,6 +3,12 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**SiriProxy Crasher (Ponyboy47)**
+
+Say "crash my proxy" and it crashes your SiriProxy.
+
+Source: https://github.com/Ponyboy47/siriproxy-crasher
+
 **KlikAanKlikUit (InterTechno) and JBmedia LightManager plugin (Joep Verhaeg)**   
 Control your JBmedia LightManager light (scenes) to control KlikAanKlikUit (InterTechno) actuators.
 
