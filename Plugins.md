@@ -3,6 +3,12 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**SiriProxy iJokes (SalmanBurhan)**
+
+Say "tell me a joke" and it tells you a random joke.
+
+Source: https://github.com/SalmanBurhan/siriproxy-iJokes
+
 **SiriProxy Crasher (Ponyboy47)**
 
 Say "crash my proxy" and it crashes your SiriProxy.
