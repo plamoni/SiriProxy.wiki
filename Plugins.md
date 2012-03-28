@@ -4,6 +4,7 @@ Here's a list of plugins that people have created, along with their sources and 
 ###Current Plugins
 
 **SiriProxy Google Places plugin (robbederks)**
+
 Say 'Nearby ...', or 'Where am I'. Works outside the US
 
 Source: https://github.com/robbederks/GooglePlacesPlugin'
