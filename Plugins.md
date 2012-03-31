@@ -3,11 +3,18 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**SiriProxy Chuck Norris plugin (robbederks)**
+
+Say 'Tell me a Chuck Norris joke!'. It has over 800 jokes in the database (www.icndb.com)
+
+Source: https://github.com/robbederks/SiriProxy-ChuckNorris
+
+
 **SiriProxy Google Places plugin (robbederks)**
 
 Say 'Nearby ...', or 'Where am I'. Works outside the US
 
-Source: https://github.com/robbederks/GooglePlacesPlugin'
+Source: https://github.com/robbederks/GooglePlacesPlugin
 
 **SiriProxy iJokes (SalmanBurhan)**
 
