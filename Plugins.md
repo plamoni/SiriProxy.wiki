@@ -3,6 +3,12 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**SiriProxy Where Am I (Swimo)**
+
+Say 'Where am I'. Shows map & tells address. Works outside the US
+
+Source: https://github.com/Swimo/SiriProxy---WhereAmI
+
 **SiriProxy Chuck Norris plugin (robbederks)**
 
 Say 'Tell me a Chuck Norris joke!'. It has over 800 jokes in the database (www.icndb.com)
