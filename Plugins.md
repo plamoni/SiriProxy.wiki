@@ -319,9 +319,15 @@ Controls your ISY-99i controlled Insteon/X10 home automation system
 
 Source:https://github.com/hoopty3/siriproxy-isy99i
 
+**ay00's MLB scores plugin** 
+
+Reads out latest/live scores for Major League Baseball (MLB) games, includes search function.
+
+Source: https://github.com/ay00/SiriProxy-MLB
+
 **ay00's NFL scores plugin** 
 
-Reads out latest/live scores for NFL football games.
+Reads out latest/live scores for NFL football games, includes search function.
 
 Source: https://github.com/ay00/SiriProxy-NFL
 
@@ -329,7 +335,7 @@ Video: http://youtu.be/LkTErbIQAVk
 
 **ay00's NBA scores plugin** 
 
-Reads out latest/live scores for NBA basketball games, as well as the channel it's on (when available).
+Reads out latest/live scores for NBA basketball games, as well as the channel it's on (when available), includes search function.
 
 Source: https://github.com/ay00/SiriProxy-NBA
 
@@ -337,7 +343,7 @@ Video: http://youtu.be/rzuSJy5jJtQ
 
 **ay00's NHL scores plugin** 
 
-Reads out latest/live scores for NHL hockey games.
+Reads out latest/live scores for NHL hockey games, includes search function.
 
 Source: https://github.com/ay00/SiriProxy-NHL
 
