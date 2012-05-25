@@ -88,5 +88,12 @@ Then get their PIDs (you probably only need to kill `ruby`) from the PID column 
     sudo kill -9 xxxx
 
 
+If you want to use special characters, such as accents, some modifications are need (see [Issue #50](https://github.com/plamoni/SiriProxy/issues/50)). Basically, you have to add the line below at the first line of every .rb file (don't panic, there's a [patch](https://github.com/eMxyzptlk/SiriProxy/commit/739b0cefb3e60b94514123c010820a1d51c99dfb.patch) for that ;) )
+
+    # -*- encoding: utf-8 -*-
+
+Also, your text editor may be configured to save files using UTF-8. Here's the command if you want to patch SiriProxy's .rb files
+
+    curl -o- https://github.com/eMxyzptlk/SiriProxy/commit/739b0cefb3e60b94514123c010820a1d51c99dfb.patch | patch -Np1
 
 This page is a work in progress. Feel free to edit it.
