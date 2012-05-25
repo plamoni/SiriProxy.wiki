@@ -75,7 +75,7 @@ TODO
 
 ## Using special characters
 
-If you want to use special characters, such as accents, some modifications are need (see [Issue #50](https://github.com/plamoni/SiriProxy/issues/50)). Basically, you have to add the line below at the first line of every .rb file (don't panic, there's a [patch](https://github.com/eMxyzptlk/SiriProxy/commit/739b0cefb3e60b94514123c010820a1d51c99dfb.patch) for that ;) )
+If you want to use special characters, such as accents, some modifications are needed (see [Issue #50](https://github.com/plamoni/SiriProxy/issues/50)). Basically, you have to add the line below at the first line of every .rb file (don't panic, there's a [patch](https://github.com/eMxyzptlk/SiriProxy/commit/739b0cefb3e60b94514123c010820a1d51c99dfb.patch) for that ;) )
 
     # -*- encoding: utf-8 -*-
 
