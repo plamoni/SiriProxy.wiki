@@ -349,9 +349,8 @@ Source: https://github.com/ay00/SiriProxy-NHL
 
 Video: coming soon
 
-**Hobbyquaker's Homematic plugin (in German)**
-
-Control Homematic Switches, Dimmers and Programs. Requires XMLAPI Firmware-Patch on your Homematic CCU.
+**Hobbyquaker's Homematic plugin (in German)**   
+Control Homematic devices (switches, dimmers, shutter controls) and run programs on the Homematic CCU.
 
 Source: https://github.com/hobbyquaker/siriproxy-homematic
 
