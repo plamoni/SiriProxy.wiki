@@ -353,7 +353,8 @@ Video: coming soon
 
 Control Homematic devices (switches, dimmers, shutter controls) and run programs on the Homematic CCU.
 
-Source: https://github.com/hobbyquaker/siriproxy-homematic
+Source: https://github.com/hobbyquaker/siriproxy-homematic   
+Video: http://www.youtube.com/watch?v=PRAo6GPoI2Y
 
 ###Other Plugin Videos
 
