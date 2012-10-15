@@ -1,5 +1,8 @@
+
+
+
 Installation instructions for other distributions and embedded form factors
---------------------------------------------------------------------------- 
+---------------------------------------------------------------------------
 
 **Plamoni's original instructions for SiriProxy on a Ubuntu 11.10 VM**  
 Source: https://gist.github.com/1428474  
