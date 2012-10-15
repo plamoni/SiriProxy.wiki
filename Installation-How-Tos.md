@@ -1,4 +1,7 @@
 Installation instructions for other distributions and form factors:
 
+**Plamoni's original instructions for SiriProxy on a Ubuntu 11.10 VM**  
+Source: https://gist.github.com/1428474  
+
 **Elvisiprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
 Source: https://gist.github.com/3889896
