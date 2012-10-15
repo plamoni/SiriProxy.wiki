@@ -1,3 +1,10 @@
+ 
+ 
+ 
+ 
+ 
+ 
+
 Installation instructions for other distributions and embedded form factors
 ---------------------------------------------------------------------------
 
