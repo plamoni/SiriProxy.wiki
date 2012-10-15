@@ -1,4 +1,3 @@
-
 Installation instructions for other distributions and embedded form factors
 ---------------------------------------------------------------------------
 
@@ -7,4 +6,5 @@ Video: http://www.youtube.com/watch?v=GQXyJR6mOk0
 Commands: https://gist.github.com/1428474  
 
 **Elvisiprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
+SheevaPlug: http://en.wikipedia.org/wiki/SheevaPlug  
 Commands: https://gist.github.com/3889896
