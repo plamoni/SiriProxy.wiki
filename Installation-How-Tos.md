@@ -13,7 +13,7 @@ Video: http://www.youtube.com/watch?v=GQXyJR6mOk0
 Instructions: https://gist.github.com/1428474  
 
 **Elvisimprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
-It wasn't easy the first time, but opens up the possibility for running SiriProxy many different low cost and low power consumption devices that can be left on 24/7.   I am currently using it to control my Nest thermostant, ISY-99i Insteon lighting controller, commercial Elk security system.   
+It wasn't easy the first time, but opens up the possibility for running SiriProxy many different low cost and low power consumption devices that can be left on 24/7.   I am currently using it to control my Nest thermostant, ISY-99i Insteon lighting controller, and commercial Elk security system.   
 SheevaPlug: http://en.wikipedia.org/wiki/SheevaPlug  
 Instructions: https://gist.github.com/3889896
 
