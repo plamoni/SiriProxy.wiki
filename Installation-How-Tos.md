@@ -13,10 +13,12 @@ Video: http://www.youtube.com/watch?v=GQXyJR6mOk0
 Instructions: https://gist.github.com/1428474  
 
 **Elvisimprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
+It wasn't easy the first time, but opens up the possibility for running SiriProxy many different low cost and low power consumtion devices that can be left on 24/7. 
 SheevaPlug: http://en.wikipedia.org/wiki/SheevaPlug  
 Instructions: https://gist.github.com/3889896
 
-**Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**   
+**Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**  
+I started this implementation before the SheevaPlug.  I ran into a few problems which I hope to resolve now that I know a little more.   
 SheevaPlug: http://en.wikipedia.org/wiki/DD-WRT   
 Instructions: Stay tuned... 
 
