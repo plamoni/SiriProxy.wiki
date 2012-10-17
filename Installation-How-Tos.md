@@ -15,3 +15,8 @@ Instructions: https://gist.github.com/1428474
 **Elvisimprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
 SheevaPlug: http://en.wikipedia.org/wiki/SheevaPlug  
 Instructions: https://gist.github.com/3889896
+
+**Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**   
+SheevaPlug: http://en.wikipedia.org/wiki/DD-WRT   
+Instructions: Stay tuned... 
+
