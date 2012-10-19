@@ -19,6 +19,6 @@ Instructions: https://gist.github.com/3889896
 
 **Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**  
 I started this implementation before the SheevaPlug.  I ran into a few problems which I hope to resolve now that I know a little more.   
-SheevaPlug: http://en.wikipedia.org/wiki/DD-WRT   
+DD-WRT: http://en.wikipedia.org/wiki/DD-WRT   
 Instructions: Stay tuned... 
 
