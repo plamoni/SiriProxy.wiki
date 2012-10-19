@@ -15,7 +15,7 @@ Instructions: https://gist.github.com/1428474
 **Elvisimprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
 It wasn't easy the first time, but opens up the possibility for running SiriProxy on many different low cost and low power consumption devices that can be left on 24/7.   I am currently using it to control my Nest thermostant, ISY-99i Insteon lighting controller, and professional grade Elk security system thanks to plugins from chilitechno and hoopty.  
 SheevaPlug: http://en.wikipedia.org/wiki/SheevaPlug  
-Instructions: https://gist.github.com/3889896
+Instructions: https://gist.github.com/3889896   
 Video: Coming soon...   
 
 **Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**  
