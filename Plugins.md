@@ -317,7 +317,13 @@ Video: http://www.youtube.com/watch?v=7fQSLhLnNzo
 
 Controls your ISY-99i controlled Insteon/X10 home automation system
 
-Source:https://github.com/hoopty3/siriproxy-isy99i
+Source:https://github.com/hoopty3/siriproxy-isy99i 
+
+**Elvisimprsntr's fork of Hoopty3's Universal Devices ISY-99i Controller Plugin**  
+
+Added ability to control the Elk, access IP cameras, and push custom images from a web server  
+
+Source:https://github.com/elvisimprsntr/siriproxy-isy99i  
 
 **ay00's MLB scores plugin** 
 
@@ -365,4 +371,3 @@ Video: http://www.youtube.com/watch?v=jke2bl7Vkbo
 
 **ay00's RedditReader plugin**   
 Video: http://www.youtube.com/watch?v=XZymkDTNizQ
-
