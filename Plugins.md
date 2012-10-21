@@ -324,6 +324,7 @@ Source:https://github.com/hoopty3/siriproxy-isy99i
 Added ability to control the Elk, access IP cameras, and push custom images from a web server  
 
 Source:https://github.com/elvisimprsntr/siriproxy-isy99i  
+Video: Coming soon...   
 
 **ay00's MLB scores plugin** 
 
