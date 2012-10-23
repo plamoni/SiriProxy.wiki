@@ -323,7 +323,7 @@ Source:https://github.com/hoopty3/siriproxy-isy99i
 
 Added ability to control the Elk, access IP cameras, and push custom images from a web server  
 
-Source:https://github.com/elvisimprsntr/siriproxy-isy99i  
+Source: https://github.com/elvisimprsntr/siriproxy-isy99i  
 Video: Coming soon...   
 
 **ay00's MLB scores plugin** 
@@ -362,6 +362,12 @@ Control Homematic devices (switches, dimmers, shutter controls) and run programs
 
 Source: https://github.com/hobbyquaker/siriproxy-homematic   
 Video: http://www.youtube.com/watch?v=PRAo6GPoI2Y
+
+**Elvisimprsntr's PictureJokes plugin**  
+SiriProxy plugin to push custom images to Siri for lots of laughs!
+
+Source: https://github.com/elvisimprsntr/siriproxy-picturejokes  
+Video: Coming soon...   
 
 ###Other Plugin Videos
 
