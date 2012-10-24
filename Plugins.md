@@ -322,7 +322,7 @@ Source:https://github.com/hoopty3/siriproxy-isy99i
 **Elvisimprsntr's fork of Hoopty3's Universal Devices ISY-99i Controller Plugin**  
 Added ability to control the Elk, access IP cameras, and push custom images from a web server  
 Source: https://github.com/elvisimprsntr/siriproxy-isy99i  
-Video: Coming soon...   
+Video: http://www.youtube.com/watch?v=rhiAsf3PV_k  
 
 **ay00's MLB scores plugin** 
 
