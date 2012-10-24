@@ -364,7 +364,7 @@ Video: http://www.youtube.com/watch?v=PRAo6GPoI2Y
 **Elvisimprsntr's PictureJokes plugin**  
 SiriProxy plugin to push custom images to Siri for lots of laughs!  
 Source: https://github.com/elvisimprsntr/siriproxy-picturejokes  
-Video: Coming soon...   
+Video: http://www.youtube.com/watch?v=jxDZMEd7IDw 
 
 ###Other Plugin Videos
 
