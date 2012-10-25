@@ -368,6 +368,10 @@ Source/Video: https://github.com/elvisimprsntr/siriproxy-picturejokes
 SiriProxy plugin to push IP camera images to Siri  
 Source/Video: https://github.com/elvisimprsntr/siriproxy-ipcam  
 
+**Elvisimprsntr's Thinkflood Redeye plugin**  
+SiriProxy plugin using Thinkflood's Redeye REST interface for IR control.
+Source/Video: https://github.com/elvisimprsntr/siriproxy-redeye 
+
 ###Other Plugin Videos
 
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
