@@ -321,8 +321,7 @@ Source:https://github.com/hoopty3/siriproxy-isy99i
 
 **Elvisimprsntr's fork of Hoopty3's Universal Devices ISY-99i Controller Plugin**  
 Added ability to control the Elk, access IP cameras, and push custom images from a web server  
-Source: https://github.com/elvisimprsntr/siriproxy-isy99i  
-Video: http://www.youtube.com/watch?v=rhiAsf3PV_k  
+Source/Video: https://github.com/elvisimprsntr/siriproxy-isy99i  
 
 **ay00's MLB scores plugin** 
 
@@ -363,8 +362,11 @@ Video: http://www.youtube.com/watch?v=PRAo6GPoI2Y
 
 **Elvisimprsntr's PictureJokes plugin**  
 SiriProxy plugin to push custom images to Siri for lots of laughs!  
-Source: https://github.com/elvisimprsntr/siriproxy-picturejokes  
-Video: http://www.youtube.com/watch?v=Z8vU7MYlLOw 
+Source/Video: https://github.com/elvisimprsntr/siriproxy-picturejokes   
+
+**Elvisimprsntr's IPCam plugin**  
+SiriProxy plugin to push IP camera images to Siri  
+Source/Video: https://github.com/elvisimprsntr/siriproxy-ipcam  
 
 ###Other Plugin Videos
 
