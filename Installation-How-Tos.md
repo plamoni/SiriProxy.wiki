@@ -17,6 +17,11 @@ It wasn't easy the first time, but opens up the possibility for running SiriProx
 SheevaPlug: http://en.wikipedia.org/wiki/SheevaPlug  
 Instructions: https://gist.github.com/3889896   
  
+**Elvisimprsntr's instructions for SiriProxy on Ubuntu Server 12.10**   
+Everything you need without Ubuntu Desktop overhead.  
+Ubuntu: http://en.wikipedia.org/wiki/Ubuntu_(operating_system)    
+Instructions: https://gist.github.com/3985559  
+
 
 **Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**  
 I started this implementation before the SheevaPlug.  I ran into a few problems which I hope to resolve now that I know a little more.   
@@ -30,6 +35,5 @@ Instructions:  http://jamesmallen.net/2012/01/29/pogoplug-as-a-siri-proxy/
 Instructions:  http://www.raspberrypi.org/phpBB3/viewtopic.php?f=28&t=9545  
 
   
-
 
 
