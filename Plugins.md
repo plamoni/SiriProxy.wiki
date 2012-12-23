@@ -75,9 +75,9 @@ Video: http://youtu.be/wrGd0kQxRDM
 Using the popular home automation software HomeSeer, you can now controll your
 whole house using Siri. Examples on commands that work are:
 
-"Lights on/off" (turns off/on all lights)
-"Turn on dining room"
-"Turn off chandalier in the dining room"
+* "Lights on/off" (turns off/on all lights)
+* "Turn on dining room"
+* "Turn off chandalier in the dining room"
 
 You can find installation instructions and source here:
 Source: https://github.com/espenhogbakk/siriproxy-homeseer
