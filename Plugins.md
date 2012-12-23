@@ -80,6 +80,7 @@ whole house using Siri. Examples on commands that work are:
 * "Turn off chandalier in the dining room"
 
 You can find installation instructions and source here:
+
 Source: https://github.com/espenhogbakk/siriproxy-homeseer
 
 **KNX Home Automation Control Plugin (Edson Alves Junior)**
