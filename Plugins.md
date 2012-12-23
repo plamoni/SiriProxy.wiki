@@ -70,11 +70,17 @@ Source: https://github.com/rakusu/SiriProxy-TV-Control
 
 Video: http://youtu.be/wrGd0kQxRDM
 
-**iDarkside's HomeSeer With TenHSserver Plugin**
+**Siri controlled home automation through HomeSeer**
 
-Controls Your Home Automation Hardware Via HomeSeer Using TenHSserver
+Using the popular home automation software HomeSeer, you can now controll your
+whole house using Siri. Examples on commands that work are:
 
-Source:https://github.com/idarkside/siriproxy-sirilights
+"Lights on/off" (turns off/on all lights)
+"Turn on dining room"
+"Turn off chandalier in the dining room"
+
+You can find installation instructions and source here:
+Source: https://github.com/espenhogbakk/siriproxy-homeseer
 
 **KNX Home Automation Control Plugin (Edson Alves Junior)**
 
