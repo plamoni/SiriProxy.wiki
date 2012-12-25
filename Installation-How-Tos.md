@@ -31,11 +31,11 @@ I started this implementation before the SheevaPlug.  I ran into a few problems 
 DD-WRT: http://en.wikipedia.org/wiki/DD-WRT   
 Instructions: Stay tuned... 
 
+**SiriProxy on Raspberry Pi**  
+Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi
+Instructions:  http://www.raspberrypi.org/phpBB3/viewtopic.php?f=28&t=9545   
+
 **SiriProxy on PogoPlug**  
 Instructions:  http://jamesmallen.net/2012/01/29/pogoplug-as-a-siri-proxy/  
 
-**SiriProxy on Raspberry Pi**  
-Instructions:  http://www.raspberrypi.org/phpBB3/viewtopic.php?f=28&t=9545  
-
   
-
