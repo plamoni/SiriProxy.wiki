@@ -32,7 +32,7 @@ DD-WRT: http://en.wikipedia.org/wiki/DD-WRT
 Instructions: Stay tuned... 
 
 **SiriProxy on Raspberry Pi**  
-Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi
+Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi  
 Instructions:  http://www.raspberrypi.org/phpBB3/viewtopic.php?f=28&t=9545   
 
 **SiriProxy on PogoPlug**  
