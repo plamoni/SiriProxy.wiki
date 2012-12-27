@@ -3,6 +3,12 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ###Current Plugins
 
+**SiriProxy DirecTV controller**
+
+Siri can change channels, tell you what's on, record things, pause, rewind, etc.
+
+Source: https://github.com/JoshuaCarroll/SiriProxy-DirectRemote
+
 **SiriProxy Where Am I (Swimo)**
 
 Say 'Where am I'. Shows map & tells address. Works outside the US
