@@ -26,14 +26,14 @@ Instructions: https://gist.github.com/3985559
 DreamPlug: http://en.wikipedia.org/wiki/DreamPlug    
 Instructions: https://gist.github.com/4046106  
 
+**Elvisimprsntr's instructions for SiriProxy on Raspberry Pi**  
+Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi  
+Instructions:  https://gist.github.com/4409751   
+
 **Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**  
 I started this implementation before the SheevaPlug.  I ran into a few problems which I hope to resolve now that I know a little more.   
 DD-WRT: http://en.wikipedia.org/wiki/DD-WRT   
 Instructions: Stay tuned... 
-
-**Elvisimprsntr's instructions for SiriProxy on Raspberry Pi**  
-Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi  
-Instructions:  https://gist.github.com/4409751   
 
 **SiriProxy on PogoPlug**  
 Instructions:  http://jamesmallen.net/2012/01/29/pogoplug-as-a-siri-proxy/  
