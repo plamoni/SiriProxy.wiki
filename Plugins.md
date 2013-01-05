@@ -72,7 +72,7 @@ Using an Arduino and Xbee modules to send serial commands that transmit raw remo
 
 The Arduino on the receiving end has an Xbee Shield with an Xbee module that is used to process the serial packets in order to transmit the associated raw remote code. The transmission of raw remote codes is sent using a 38khz Infrared LED hooked up to a PWM pin on the Arduino board. Original remote codes are decoded using an IR receiver diode and saved to a header file along side the Arduino sketch code.
 
-Source: https://github.com/rakusu/SiriProxy-TV-Control
+Source: https://github.com/gotnull/SiriProxy-TV-Control
 
 Video: http://youtu.be/wrGd0kQxRDM
 
