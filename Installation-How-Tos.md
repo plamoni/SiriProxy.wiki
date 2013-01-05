@@ -29,7 +29,7 @@ Instructions: https://gist.github.com/4046106
 **Elvisimprsntr's instructions for SiriProxy on Raspberry Pi**  
 Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi  
 Instructions:  https://gist.github.com/4409751   
-Preinstalled SD Card Image: http://sourceforge.net/projects/siriproxyrpi/   
+Preconfigured SD Card Image: http://sourceforge.net/projects/siriproxyrpi/   
 
 **Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**  
 I started this implementation before the SheevaPlug.  I ran into a few problems which I hope to resolve now that I know a little more.   
