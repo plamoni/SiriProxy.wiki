@@ -3,6 +3,10 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ## Current Plugins
 
+### SiriProxy Find My iPhone 
+Use Siri to trigger a Find My iPhone alert on any of your iPhones or iPads
+- Source: https://github.com/mgbowman/siriproxy-findmyiphone/
+
 ### SiriProxy DirecTV controller
 Siri can change channels, tell you what's on, record things, pause, rewind, etc.
 - Source: https://github.com/JoshuaCarroll/SiriProxy-DirectRemote
