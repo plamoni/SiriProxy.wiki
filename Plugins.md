@@ -3,7 +3,7 @@ Here's a list of plugins that people have created, along with their sources and 
 
 ## Current Plugins
 
-### SiriProxy got GitHub Status API
+### SiriProxy GitHub Status API
 Use Siri to query what the status of GitHub is using it's status API.
 - Source: https://github.com/Deanmv/SiriProxy-GithubStatus
 
