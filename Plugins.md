@@ -1,4 +1,4 @@
-Here's a lists of plugins that people have created, along with their sources and demo videos when available:
+Here's a list of plugins that people have created, along with their sources and demo videos when available:
 
 
 ## Current Plugins
