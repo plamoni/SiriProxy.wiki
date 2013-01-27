@@ -270,6 +270,10 @@ Controls your ISY-99i controlled Insteon/X10 home automation system
 Added ability to control the Elk, access IP cameras, and push custom images from a web server  
 - Source/Video: https://github.com/elvisimprsntr/siriproxy-isy99i  
 
+### mghan's Elk M1 Controller Plugin
+Based on fork of elvisimprsntr's ISY-99i Controller Plugin.  Modified to directly control the Elk M1 including lighting, alarm, temperature etc.
+- Source: https://github.com/mghan/siriproxy-m1  
+
 ### ay00's MLB scores plugin
 Reads out latest/live scores for Major League Baseball (MLB) games, includes search function.
 - Source: https://github.com/ay00/SiriProxy-MLB
