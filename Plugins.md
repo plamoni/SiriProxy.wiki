@@ -3,6 +3,11 @@ Here's a lists of plugins that people have created, along with their sources and
 
 ## Current Plugins
 
+### SiriProxyGUI
+This program simulates the start up process of SiriProxy and much more!
+- Source: http://siriproxygui.blogspot.com
+- Video: http://www.youtube.com/watch?v=075LvHpkvRM&feature=youtu.be
+
 ### SiriProxy Arduino
 Use Siri to control your Arduino
 - Source: https://github.com/nicoritschel/siriproxy-arduino
