@@ -67,7 +67,20 @@ And you said "how do I get to store" to Siri, it wouldn't match, because the reg
 
 ## Passing configuration options to your plugin
 
-TODO
+You can pass configuration options from the `config.yml` file as individual parameters or as a Hash.  
+
+Example `config.yml` 
+
+    - name: 'IPCam'
+      path: './plugins/siriproxy-ipcam'
+      camurls: { 'garage': 'http://192.168.69.81/cgi/jpg/image.cgi', 
+                 'porch': 'http://192.168.69.82/cgi/jpg/image.cgi', 
+                 'roof': 'http://192.168.69.83/cgi/jpg/image.cgi', 
+                 'living room': 'http://192.168.69.85/Jpeg/CamImg.jpg' } #URLs of IP camera image.
+      camid: 'username'
+      campw: 'password'
+      webip: 'http://192.168.69.95' #IP address of web server to cache camera images
+
 
 ## Making Siri remember things
 
