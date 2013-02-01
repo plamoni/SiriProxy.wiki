@@ -40,10 +40,10 @@ Now test it out! Use your phone to say "hello siri proxy". If you get the correc
 ## Publishing your plugin for others to install
 
 You can post to GH using the old school command line method, or you can simply download the native app for your OS distribution which makes it 1000X easier to mange your GH repos.  The easiest way is to clone an existing repo and tweak from there.   
- 
+
 http://windows.github.com/help.html  
 http://mac.github.com/help.html  
-  
+
 Also edit Plamoni's SiriProxy plugins page to add links to your repo and demo videos.  
 
 https://github.com/p...xy/wiki/Plugins  
