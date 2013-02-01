@@ -67,7 +67,7 @@ And you said "how do I get to store" to Siri, it wouldn't match, because the reg
 
 ## Passing configuration options to your plugin
 
-You can pass configuration options from the `config.yml` file as individual parameters or as a Hash.  
+You can pass configuration options from the `config.yml` file as individual parameters or as a Hash.  For example, passing in a Hash of multiple URLs and corresponding check for missing options.
 
 Example `config.yml` 
 
@@ -80,6 +80,22 @@ Example `config.yml`
       camid: 'username'
       campw: 'password'
       webip: 'http://192.168.69.95' #IP address of web server to cache camera images
+
+Example code from plugin.
+
+     class SiriProxy::Plugin::IPCam < SiriProxy::Plugin
+       attr_accessor :camurls
+       attr_accessor :camid
+       attr_accessor :campw
+       attr_accessor :webip
+  
+       def initialize(config = {})
+         @camUrl = Hash.new
+         @camUrl = config["camurls"]
+         @camAuth = nil
+         @camAuth = {:http_basic_authentication => [config["camid"], config["campw"]]} if config["camid"] 
+         @webIp = config["webip"] 
+       end
 
 
 ## Making Siri remember things
