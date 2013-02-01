@@ -71,13 +71,19 @@ TODO
 
 ## Making Siri remember things
 
-TODO
+One way to get Siri to remember things is to cache them to a file which is restored upon reinitialization of SiriProxy.  For example, if you have multiple key/value pairs you want Siri to remember you can store them in a Hash and write/read from a CSV file.
+
+     require 'csv'
+
+
+
+
 
 ## Using special characters
 
 If you want to use special characters, such as accents, some modifications are needed (see [Issue #50](https://github.com/plamoni/SiriProxy/issues/50)). Basically, you have to add the line below at the first line of _any_ .rb file (don't panic, there's a [patch](https://github.com/eMxyzptlk/SiriProxy/commit/739b0cefb3e60b94514123c010820a1d51c99dfb.patch) for that ;) )
 
-    # -*- encoding: utf-8 -*-
+     # -*- encoding: utf-8 -*-
 
 Also, your text editor may be configured to save files using UTF-8. Here's the command if you want to patch SiriProxy's .rb files
 
