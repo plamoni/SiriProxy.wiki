@@ -67,7 +67,7 @@ And you said "how do I get to store" to Siri, it wouldn't match, because the reg
 
 ## Passing configuration options to your plugin
 
-You can pass configuration options from the `config.yml` file as individual parameters or as a Hash.  For example, passing in a Hash of multiple URLs and corresponding check for missing options.
+You can pass configuration options from the `config.yml` file as individual parameters or as a Hash.  For example, passing in a Hash of multiple key/value pairs, and corresponding check for missing options.
 
 Example `config.yml` 
 
