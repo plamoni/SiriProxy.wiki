@@ -75,7 +75,7 @@ One way to get Siri to remember things is to cache them to a file which is resto
 
      require 'csv' 
 
-     # Read from a CSV file:
+     # Read Hash from a CSV file:
      @reFile = "#{Dir.home}/.siriproxy/resel.csv"
      @reSel = Hash.new
      if File.exists?(@reFile)
@@ -87,7 +87,7 @@ One way to get Siri to remember things is to cache them to a file which is resto
      	@reSel["feed"] = "ota"
      end
      
-     # Write to a CSV file:
+     # Write Hash to a CSV file:
      	CSV.open(@reFile, "wb") {|csv| @reSel.to_a.each {|elem| csv << elem} }``
 
 ## Using special characters
