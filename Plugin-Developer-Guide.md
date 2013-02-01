@@ -73,11 +73,22 @@ TODO
 
 One way to get Siri to remember things is to cache them to a file which is restored upon reinitialization of SiriProxy.  For example, if you have multiple key/value pairs you want Siri to remember you can store them in a Hash and write/read from a CSV file.
 
-     require 'csv'
+require 'csv' 
 
-
-
-
+# Read from a CSV file:
+@reFile = "#{Dir.home}/.siriproxy/resel.csv"
+@reSel = Hash.new
+if File.exists?(@reFile)
+	@reSel = Hash[CSV.read(@reFile)]
+else
+	@reSel["redeye"] = "living"
+	@reSel["room"] = "living"
+	@reSel["device"] = "tv"
+	@reSel["feed"] = "ota"
+end
+     
+# Write to a CSV file:
+	CSV.open(@reFile, "wb") {|csv| @reSel.to_a.each {|elem| csv << elem} }
 
 ## Using special characters
 
