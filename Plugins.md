@@ -6,6 +6,7 @@ Here's a lists of plugins that people have created, along with their sources and
 ### SiriProxy Arduino
 Use Siri to control your Arduino
 - Source: https://github.com/nicoritschel/siriproxy-arduino
+- Video: http://www.youtube.com/watch?v=l1QvFahhBUU
 
 ### SiriProxy GitHub Status API
 Use Siri to query what the status of GitHub is using it's status API.
