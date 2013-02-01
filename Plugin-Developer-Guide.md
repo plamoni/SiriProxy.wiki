@@ -71,7 +71,7 @@ TODO
 
 ## Making Siri remember things
 
-One way to get Siri to remember things is to cache them to a file which is restored upon reinitialization of SiriProxy.  For example, if you have multiple key/value pairs you want Siri to remember you can store them in a Hash and write/read from a CSV file.
+One way to get Siri to remember things is to cache them to a file which is restored upon reinitialization of SiriProxy.  For example, if you have multiple key/value pairs you want Siri to remember you can store them in a Hash and write/read to/from a CSV file.
 
      require 'csv' 
 
