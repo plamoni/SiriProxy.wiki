@@ -46,7 +46,7 @@ http://mac.github.com/help.html
 
 Also edit Plamoni's SiriProxy plugins page to add links to your repo and demo videos.  
 
-https://github.com/p...xy/wiki/Plugins  
+https://github.com/plamoni/SiriProxy/wiki/Plugins
 
 ## Regex tips
 
