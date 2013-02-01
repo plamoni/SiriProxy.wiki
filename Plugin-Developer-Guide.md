@@ -88,7 +88,7 @@ One way to get Siri to remember things is to cache them to a file which is resto
      end
      
      # Write Hash to a CSV file:
-     	CSV.open(@reFile, "wb") {|csv| @reSel.to_a.each {|elem| csv << elem} }``
+     	CSV.open(@reFile, "wb") {|csv| @reSel.to_a.each {|elem| csv << elem} }
 
 ## Using special characters
 
