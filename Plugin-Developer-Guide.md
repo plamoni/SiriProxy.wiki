@@ -67,7 +67,7 @@ And you said "how do I get to store" to Siri, it wouldn't match, because the reg
 
 ## Passing configuration options to your plugin
 
-You can pass configuration options from the `config.yml` file as individual parameters or as a Hash.  For example, passing in a Hash of multiple key/value pairs, and corresponding check for missing options.
+You can pass configuration options from the `config.yml` file as individual parameters or as a Hash.  For example, passing in a Hash of multiple key/value pairs, and corresponding check for missing options. (Source: https://github.com/elvisimprsntr/siriproxy-ipcam)
 
 Example `config.yml` 
 
@@ -100,7 +100,7 @@ Example code from plugin.
 
 ## Making Siri remember things
 
-One way to get Siri to remember things is to cache them to a file which is restored upon reinitialization of SiriProxy.  For example, if you have multiple key/value pairs you want Siri to remember you can store them in a Hash and write/read to/from a CSV file.
+One way to get Siri to remember things is to cache them to a file which is restored upon reinitialization of SiriProxy.  For example, if you have multiple key/value pairs you want Siri to remember you can store them in a Hash and write/read to/from a CSV file. (Source: https://github.com/elvisimprsntr/siriproxy-redeye)
 
      require 'csv' 
 
