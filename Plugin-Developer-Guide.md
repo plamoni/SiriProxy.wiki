@@ -79,16 +79,16 @@ One way to get Siri to remember things is to cache them to a file which is resto
      @reFile = "#{Dir.home}/.siriproxy/resel.csv"
      @reSel = Hash.new
      if File.exists?(@reFile)
-	@reSel = Hash[CSV.read(@reFile)]
+     	@reSel = Hash[CSV.read(@reFile)]
      else
-	@reSel["redeye"] = "living"
-	@reSel["room"] = "living"
-	@reSel["device"] = "tv"
-	@reSel["feed"] = "ota"
+     	@reSel["redeye"] = "living"
+     	@reSel["room"] = "living"
+     	@reSel["device"] = "tv"
+     	@reSel["feed"] = "ota"
      end
      
      # Write to a CSV file:
-	CSV.open(@reFile, "wb") {|csv| @reSel.to_a.each {|elem| csv << elem} }``
+     	CSV.open(@reFile, "wb") {|csv| @reSel.to_a.each {|elem| csv << elem} }``
 
 ## Using special characters
 
