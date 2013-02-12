@@ -3,6 +3,11 @@ Here's a lists of plugins that people have created, along with their sources and
 
 ## Current Plugins
 
+### SiriProxy-Image (DJXFMA)
+Show images on given search by spoken "show cookie monster" then uses "show more" for more results.
+And also works with "show nine gag", which will show images from 9gag. Use "show more" for another page.
+- Source: https://github.com/DJXFMA/SiriProxy-Image
+
 ### SiriProxyGUI
 This program simulates the start up process of SiriProxy and much more!
 - Source: http://siriproxygui.blogspot.com
