@@ -4,12 +4,12 @@ So there are a lot of commands that get processed through Siri. I decided that i
 
 I'm still not certain how this all will work, but let's give it a shot and see.
 
-siriproxy-example:
-Where am I? - Outputs current location.
-Test SiriProxy - Outputs the status of your proxy.
-Test map - Tests the map.
-SiriProxy number - Outputs said number.
-SiriProxy test question - Promotes a Siri conversation.
-You don't say - Provokes sassy response.
-SiriProxy test state - Unknown.
-Confirm state change - Unknown.
+* siriproxy-example:
+1. Where am I? - Outputs current location.
+2. Test SiriProxy - Outputs the status of your proxy.
+3. Test map - Tests the map.
+4. SiriProxy number - Outputs said number.
+5. SiriProxy test question - Promotes a Siri conversation.
+6. You don't say - Provokes sassy response.
+7. SiriProxy test state - Unknown.
+8. Confirm state change - Unknown.
