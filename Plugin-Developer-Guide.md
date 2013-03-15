@@ -39,7 +39,7 @@ Now test it out! Use your phone to say "hello siri proxy". If you get the correc
 
 ## How to add other plugins ##
 
-It depends on a number of factors: SP installed as root or user, SP installed as gem or cloned, and the instructions for the particular plugin.  There are also a number of ways to add plugins.  For example, if everything is installed as root and SiriProxy is installed as a Ruby gem, you can do the following:  
+It depends on a number of factors: SP installed as root or user, SP installed as a gem or cloned, and the instructions for the particular plugin.  There are also a number of ways to add plugins.  For example, if everything is installed as root and SiriProxy is installed as a Ruby gem, you can do the following:  
 
  1. For plugins which tell you to add `git: 'git://github.com/...` to the `config.yml` file, simply add the plugin specifics to the `/root/.siriproxy/config.yml` file.
  2. For plugins which tell you to add `path: './plugins/...` to the `config.yml` file, there are a couple of ways to do this:
