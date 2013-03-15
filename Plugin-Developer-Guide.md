@@ -37,6 +37,16 @@ Start up your Siri proxy server again with:
 
 Now test it out! Use your phone to say "hello siri proxy". If you get the correct response, it works! Congratulations!
 
+## How to add other plugins ##
+
+It depends on a number of factors: Installed as root vs. user, installed as gem or cloned SP repo, and the instructions for the particular plugin.  There are also a number of ways to install plugins.  For example, if everything is installed as root and SiriProxy is installed as a Ruby gem, you can do the following:  
+
+ 1. For plugins which tell you to add `git: 'git://github.com/...` to the `config.yml` file, simply add the plugin specifics to the `/root/.siriproxy/config.yml` file.
+ 2. For plugins which tell you to add `path: './plugins/...` to the `config.yml` file, there are a couple of ways to do this:
+    - **The hard way** is to add the plugin specifics to the `/root/.siriproxy/config.yml` file, clone/download the plugin repo, and copy to or create a symbolic link in the `/usr/local/rvm/gems/ruby-2.0.0-p#/gems/siriproxy-0.5.#/plugins/` directory.  **Note: Replace #'s as appropriate, and make sure to name the plugin directory or symbolic link the same as specified in the `config.yml` file.**    
+    - **The easy way** is to simply clone/download the plugin repo to a `/root/plugins` directory, optionally create symbolic links in the `/root/plugins/` directory, then explicitly define the entire path in the `config.yml` file. **Note: This may break some plugins that explicitly define a file path for other cached or configuration files. You may need to tweak those plugins to look for those files in the appropriate directory.** 
+ 3. Then, perform `siriproxy bundle` and launch SiriProxy again. 
+
 ## Publishing your plugin for others to install
 
 You can post to GH using the old school command line method, or you can simply download the native app for your OS distribution which makes it 1000X easier to mange your GH repos.  The easiest way is to clone an existing repo and tweak from there.   
