@@ -28,7 +28,7 @@ Instructions: https://gist.github.com/4046106 (Out of date)
 
 **Elvisimprsntr's instructions for SiriProxy on Raspberry Pi**  
 Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi  
-Instructions:  https://gist.github.com/4409751   
+Instructions:  https://gist.github.com/4409751 (Up to date)  
 Preconfigured SD Card Image: http://sourceforge.net/projects/siriproxyrpi/   
 
 **Elvisimprsntr's instructions for SiriProxy on DD-WRT based router**  
