@@ -15,16 +15,16 @@ Instructions: https://gist.github.com/1428474
 **Elvisimprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
 It wasn't easy the first time, but opens up the possibility for running SiriProxy on many different low cost and low power consumption devices that can be left on 24/7.   I am currently using it to control my Nest thermostat, ISY-99i Insteon lighting controller, and professional grade Elk security system thanks to plugins from [Chilitechno] (https://github.com/chilitechno/SiriProxy-NestLearningThermostat) and [my fork from Hoopty3.] (https://github.com/elvisimprsntr/siriproxy-isy99i)   
 SheevaPlug: http://en.wikipedia.org/wiki/SheevaPlug  
-Instructions: https://gist.github.com/3889896   
+Instructions: https://gist.github.com/3889896 (Out of date)   
  
 **Elvisimprsntr's instructions for SiriProxy on Ubuntu Server 12.10**   
 Everything you need without Ubuntu Desktop overhead.  
 Ubuntu: http://en.wikipedia.org/wiki/Ubuntu_(operating_system)    
-Instructions: https://gist.github.com/3985559  
+Instructions: https://gist.github.com/3985559 (Out of date)  
 
 **Elvisimprsntr's instructions for SiriProxy on a Marvell DreamPlug**   
 DreamPlug: http://en.wikipedia.org/wiki/DreamPlug    
-Instructions: https://gist.github.com/4046106  
+Instructions: https://gist.github.com/4046106 (Out of date)  
 
 **Elvisimprsntr's instructions for SiriProxy on Raspberry Pi**  
 Raspberry Pi: http://en.wikipedia.org/wiki/Raspberry_Pi  
