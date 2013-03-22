@@ -20,7 +20,7 @@ Instructions: https://gist.github.com/3889896 (Out of date)
 **Elvisimprsntr's instructions for SiriProxy on Ubuntu Server 12.10**   
 Everything you need without Ubuntu Desktop overhead.  
 Ubuntu: http://en.wikipedia.org/wiki/Ubuntu_(operating_system)    
-Instructions: https://gist.github.com/3985559 (Out of date)  
+Instructions: https://gist.github.com/3985559 (Out of date - follow Plamoni's new instructions)  
 
 **Elvisimprsntr's instructions for SiriProxy on a Marvell DreamPlug**   
 DreamPlug: http://en.wikipedia.org/wiki/DreamPlug    
