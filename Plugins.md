@@ -338,7 +338,9 @@ Controls home electric appliances with iRemocon.
 - Source: https://github.com/katsuma/SiriProxy-iRemocon
 - Video: http://www.youtube.com/watch?v=K_0VNat-m8Q
 
-
+### External IP Address ([bahamas10](https://github.com/bahamas10))
+A SiriProxy plugin that shows your external IP address
+- Source: https://github.com/bahamas10/siriproxy-externalip
 
 ## Other Plugin Videos
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
