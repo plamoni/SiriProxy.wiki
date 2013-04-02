@@ -88,6 +88,12 @@ The Arduino on the receiving end has an Xbee Shield with an Xbee module that is 
 - Source: https://github.com/gotnull/SiriProxy-TV-Control
 - Video: http://youtu.be/wrGd0kQxRDM
 
+### Automate your HAI smarthome with SiriProxy+HaikuHelper
+
+This plugin allows you to control an HAI home automation system via HaikuHelper.
+
+- Source: http://github.com/lupinglade/siriproxy-haikuhelper
+
 ### Siri controlled home automation through HomeSeer
 Using the popular home automation software HomeSeer, you can now controll your
 whole house using Siri. Examples on commands that work are:
