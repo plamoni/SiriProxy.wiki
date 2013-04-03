@@ -10,7 +10,10 @@ Installation instructions for other distributions and embedded form factors
 
 **Plamoni's original instructions for SiriProxy on a Ubuntu 11.10 VM**  
 Video: http://www.youtube.com/watch?v=GQXyJR6mOk0   
-Instructions: https://gist.github.com/1428474  
+Instructions: https://gist.github.com/1428474
+
+**LinuxDave's instructions for SiriProxy on Ubuntu 12.10**  
+Instructions: http://www.modernhoot.com/157/how-to-install-siriproxy-on-ubuntu-12-10/  
 
 **Elvisimprsntr's instructions for SiriProxy on a Marvell SheevaPlug**   
 It wasn't easy the first time, but opens up the possibility for running SiriProxy on many different low cost and low power consumption devices that can be left on 24/7.   I am currently using it to control my Nest thermostat, ISY-99i Insteon lighting controller, and professional grade Elk security system thanks to plugins from [Chilitechno] (https://github.com/chilitechno/SiriProxy-NestLearningThermostat) and [my fork from Hoopty3.] (https://github.com/elvisimprsntr/siriproxy-isy99i)   
