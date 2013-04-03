@@ -348,6 +348,10 @@ Controls home electric appliances with iRemocon.
 A SiriProxy plugin that shows your external IP address
 - Source: https://github.com/bahamas10/siriproxy-externalip
 
+### Latest Node.JS Version ([bahamas10](https://github.com/bahamas10))
+A SiriProxy plugin that shows the latest stable version of Node.js
+- Source: https://github.com/bahamas10/siriproxy-latestnodejs
+
 ## Other Plugin Videos
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
 
