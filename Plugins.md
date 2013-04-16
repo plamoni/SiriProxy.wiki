@@ -66,6 +66,11 @@ Control your JBmedia LightManager light (scenes) to control KlikAanKlikUit (Inte
 - Source: https://github.com/joepv/SiriProxy-LightManager   
 - Video: http://www.youtube.com/watch?v=dO0sCHHAiyQ    
 
+### HomeWizard plugin (BasPost)
+This is a simple plugin for SiriProxy to voice command a HomeWizard system.
+Turn on/off or dim KlikAanKlikUit switches. Based on and inspired by the LightManger plugin by Joep Verhaeg
+- Source: https://github.com/BasPost/siriproxy-homewizard
+
 ### Siri Proxy quotation and facts plugin (muhkuh0815) - in German
 let Siri say a random famous quotation or random useless fact - in German.
 - Source: https://github.com/muhkuh0815/siriproxy-zitat
