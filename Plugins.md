@@ -68,7 +68,8 @@ Control your JBmedia LightManager light (scenes) to control KlikAanKlikUit (Inte
 
 ### HomeWizard plugin (BasPost)
 This is a simple plugin for SiriProxy to voice command a HomeWizard system.
-Turn on/off or dim KlikAanKlikUit switches. Based on and inspired by the LightManger plugin by Joep Verhaeg
+Turn on/off or dim KlikAanKlikUit switches.
+Based on and inspired by the LightManger plugin by Joep Verhaeg
 - Source: https://github.com/BasPost/siriproxy-homewizard
 
 ### Siri Proxy quotation and facts plugin (muhkuh0815) - in German
