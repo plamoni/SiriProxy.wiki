@@ -358,6 +358,8 @@ A SiriProxy plugin that shows your external IP address
 A SiriProxy plugin that shows the latest stable version of Node.js
 - Source: https://github.com/bahamas10/siriproxy-latestnodejs
 
+Pee
+
 ## Other Plugin Videos
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
 
