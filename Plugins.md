@@ -3,6 +3,11 @@ Here's a lists of plugins that people have created, along with their sources and
 
 ## Current Plugins
 
+### SiriProxy for GoSquared
+
+Uses the GoSquared API to let you see analytics information about your website if you use GoSquared.
+- Source: https://github.com/Deanmv/SiriProxy-GoSquared
+
 ### SiriProxy LightWaveRF Controller
 Use Siri to control [LightWaveRF devices](http://www.lightwaverf.com) via a [LightwaveRF Wifi Link](http://amzn.to/YPnRjZ) and the [LightwaveRF Gem](http://rubydoc.info/gems/lightwaverf/).
 - Source: https://github.com/ianperrin/siriproxy-lwrf
