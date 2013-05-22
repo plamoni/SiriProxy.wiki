@@ -302,6 +302,11 @@ Controls Your XBMC Media Center
 - Source:https://github.com/brainwave9/SiriProxy-XBMC
 - Video: http://www.youtube.com/watch?v=7fQSLhLnNzo
 
+### djxfma's XBMC Plugin
+A fork of the above brainwave9's XBMC plugin, but has more features to control your XBMC Media Center.
+- Source: https://github.com/DJXFMA/SiriProxy-XBMC
+- Discussion/Screenshots: http://forum.xbmc.org/showthread.php?tid=116533&pid=1332420#pid1332420
+
 ### jnpetersen's EyeTV Plugin
 Controls your EyeTV program
 - Source: https://github.com/jnpetersen/SiriProxy-EyeTV
