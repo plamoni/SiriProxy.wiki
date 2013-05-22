@@ -302,6 +302,10 @@ Controls Your XBMC Media Center
 - Source:https://github.com/brainwave9/SiriProxy-XBMC
 - Video: http://www.youtube.com/watch?v=7fQSLhLnNzo
 
+### jnpetersen's EyeTV Plugin
+Controls your EyeTV program
+- Source: https://github.com/jnpetersen/SiriProxy-EyeTV
+
 ### Hoopty3's Universal Devices ISY-99i Controller Plugin
 Controls your ISY-99i controlled Insteon/X10 home automation system
 - Source:https://github.com/hoopty3/siriproxy-isy99i 
