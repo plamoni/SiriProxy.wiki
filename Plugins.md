@@ -3,6 +3,11 @@ Here's a lists of plugins that people have created, along with their sources and
 
 ## Current Plugins
 
+### SiriProxy for Indigo
+
+Uses the Indigo REST API to let you control your Indigo Home Automation server.
+- Source: https://github.com/msreynolds/siriproxy-violet
+
 ### SiriProxy for GoSquared
 
 Uses the GoSquared API to let you see analytics information about your website if you use GoSquared.
