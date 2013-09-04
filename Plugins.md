@@ -377,6 +377,11 @@ A SiriProxy plugin that shows your external IP address
 A SiriProxy plugin that shows the latest stable version of Node.js
 - Source: https://github.com/bahamas10/siriproxy-latestnodejs
 
+### Vera home automation system plugin 
+Control your Vera home automation system through SiriProxy.  Though limited in scope (for now), this plugin will automatically configure itself to your vera system's devices and scenes.
+- Source: https://github.com/andrewgarfield/siriproxy-vera
+- Discussions: http://forum.micasaverde.com/index.php/topic,16081.0.html
+
 ## Other Plugin Videos
 There's no source available for these plugins, or they are designed with the legacy plugin API. But the videos are sometimes cool to watch:
 
