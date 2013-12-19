@@ -24,7 +24,7 @@ And also works with "show nine gag", which will show images from 9gag. Use "show
 
 ### SiriProxyGUI
 This program simulates the start up process of SiriProxy and much more!
-- Source: http://siriproxygui.blogspot.com
+- Source: http://nicksjavascript.blogspot.com
 - Video: http://www.youtube.com/watch?v=075LvHpkvRM&feature=youtu.be
 
 ### SiriProxy Minecraft Server Fetcher
